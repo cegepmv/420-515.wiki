@@ -26,3 +26,20 @@
    
 # Tester la commande mvn avec l'option d'utiliser le fichier settings
 
+
+        <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 https://maven.apache.org/xsd/settings-1.0.0.xsd">
+        <servers>
+            <server>
+                <id>dev</id>
+                <username>deploy-user</username>
+                <password>yourpassword</password>
+            </server>
+        </servers>
+    </settings>
+
+1. Testez la commande 
+   
+        mvn deploy -s settings.xml
+
+
