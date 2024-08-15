@@ -1,0 +1,41 @@
+# Laboratoire Git (avec GitHub)
+
+1. Création du projet à partir de Spring Initializr
+![image](img/springinitilizer.png)
+    Choisir Maven, Spring Boot 3.3.2, Jar, Java 17.
+
+2. Ajoutez les dépendances de votre choix.
+   Suggestion: Lombok, Spring Reactive Web, etc.
+
+3. Cliquez sur Generate pour récupérer votre projet gabarit.
+
+4. Créez le repository dans github.
+
+6. Récupérer votre repository vide à partir de la commande git clone *adresseici*.
+
+7. Configurer votre user.name et user.email à l'aide de la commande git config.
+
+Initialisez votre projet.
+
+Créer un fichier *.gitignore* pour exclure les fichiers non répertoriés.
+
+Dans le répertoire du projet (.git) exécutez la commande: 
+
+    git init.
+
+Ajoutez les fichiers.
+
+    git add .
+
+Créer un commit avec un message.
+
+    git commit -m "Début du projet"
+
+Validez l'historique.
+
+    git logs
+
+Poussez vos changements sur le repository remote.
+
+    git push
+

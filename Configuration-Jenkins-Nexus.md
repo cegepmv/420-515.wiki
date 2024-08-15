@@ -24,7 +24,7 @@
 1. Ajouter l'adresse url de votre repository.
 2. Ajouter l'utilisateur et le mot de passe que vous venez de créer.
 
-# Créer le repository dans Nexus
+# Créer le repository maven dans Nexus
 
 1.  Dans *server administration and configuration*.
 2.  Cliquez sur *Repository - Repositories*.
