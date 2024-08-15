@@ -7,65 +7,6 @@ minikube kubectl cluster-info
 Kubernetes control plane is running at https://192.168.49.2:8443
 CoreDNS is running at https://192.168.49.2:8443/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy
 
-2. Création du Dockerfile
-   
-![image](https://miro.medium.com/v2/resize:fit:720/format:webp/1*bQs7kGuHjLfgXEJPxhzzuw.png)
-
-    FROM eclipse-temurin:21
-    ARG JAR_FILE=/target/*.jar
-    COPY ${JAR_FILE} app.jar
-    ENTRYPOINT ["java","-jar","/app.jar"]
-
-
-3. Build du docker
-
-    sudo docker build . -t maintenance:0.0.5
-
-
-
-# Valider l'Application localement avant de déployer
-
-Démarrer votre application Spring Boot via le run configuration dans Intellij. 
-http://localhost:8080/actuator/health
-
-Vous devriez voir dans le fureteur: 
-
-    {"status":"UP"}
-
-
-Référence: https://medium.com/codemonday/setup-nexus-oss-on-docker-as-docker-registry-for-learning-748c23f0b951
-
-# Créer le repository Docker dans Nexus
-
-1.  Dans *server administration and configuration*.
-2.  Cliquez sur *Repository - Repositories*.
-   ![image](img/nexus_repo1.png)
-
-3.  Créer un repository *dev-docker (Hosted)*.
-4.  Donnez-lui un nom. Tel que *docker*. Http port: 8433.
-5.  Créer un repository *Docker (Group)*.  
-6.  Donnez-lui un nom. Tel que *docker-group*. Http port: 8434.
-7.  Ajouter *dev-docker* comme membre du groupe.
-
-8. Ajout du Nexus au Docker
-
-Ajout fichier pour repository insécure (non-https)
-
-sudo vi /etc/docker/daemon.json
-
-    {
-    "insecure-registries" : [ "172.16.189.130:8082", "172.16.189.130:8081" ]
-    }
-
-Repartir le service docker    
-    
-    sudo service docker restart
-    -> Valider le champ insecure-registry
-    sudo docker info
-
-
-
-
 # Création du fichier YAML pour décrire l'application qui sera déployé.
 
     apiVersion: apps/v1
