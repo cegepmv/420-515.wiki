@@ -1,0 +1,1 @@
+# Configuration Jenkins agent sur une VM secondaire
