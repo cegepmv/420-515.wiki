@@ -1,0 +1,27 @@
+# Introduction à Git
+
+Git est un logiciel de contrôle de version. Il permet de gérer des fichiers et leur évolution dans le temps. 
+
+Il permet de retracer l’origine de chaque modification, de rétablir des versions
+précédentes et permet l’intégration de modifications effectuées en parallèle. 
+
+# Concept
+
+Le principe d’un gestionnaire de version est qu’il gère un document comme “une
+base” à laquelle est ajouté une suite de modifications.
+
+
+Il y a un dépôt commun (Remote) et les contributeurs travaillent sur des versions locales.
+
+
+Lorsqu’un contributeur a réalisé une modification qui est prête à envoyer il pousse (push) celle-ci vers le dépôt, qui en garde la trace avec un identifiant unique. 
+
+Git est en fait un gestionnaire de version décentralisé. Il y a 2 dépôts : remote et local. De plus, il maintient une version brouillon (staged, sandbox) sur le poste local.
+
+
+# Référence
+
+Richard E. Silverman (2013), Git Pocket Guide, O'Reilly
+
+Alice Jacquot, Introduction à Git
+https://www.lri.fr/~jacquot/ipo/introAGit.pdf
