@@ -1,1 +1,61 @@
 # Configuration Jenkins agent sur une VM secondaire
+
+Démarrer une 2ième VM dans VMWare (fournit dans le cours)
+
+Mise à jour de la VM pour l'agent Jenkins
+    
+    sudo apt update
+
+Ajout de Java
+
+    sudo apt install default-jre
+
+Reférence:
+https://opensource.com/article/19/11/install-java-linux
+
+Ajout de Maven
+
+    sudo apt install maven -y
+
+# Ajout de la connexion vers cette VM dans Jenkins
+
+Connexion sur adresseIp:8080
+
+1. Entrez votre usager (admin) et le mot de passe temporaire local pour la VM.
+
+2. Cliquez sur *Adminitrer Jenkins*.
+
+3. Cliquez sur *Nodes*.
+
+Vous devriez voir le Controlleur comme seul Node dans la liste.
+
+4. Cliquez sur * + New Node *
+
+    Entrez le nom du noeud: *JavaAgent*
+    Type : *Permanent Agent*
+
+5. Cliquez sur Créer.
+
+Dans le prochain formulaire, entrez des valeurs dans les champs suivants:
+
+        Répertoire de travail du système distant
+            /home/user1
+
+        Étiquettes (sera utilisé dans votre pipeline)
+            *JavaAgent*
+
+        Méthode de lancement
+            Launch agents via SSH
+
+        Host
+            L'adresse IP de votre VM (secondaire)
+
+        Crendetials
+            user1 et mot de passe donné pour cette VM
+
+        Choisissez ces credentials une fois ajouté dans la fenêtre Modal.
+
+6. Cliquez sur *enregistré* à la fin.
+
+ ![image](img/create_jenkins_agent.png)
+
