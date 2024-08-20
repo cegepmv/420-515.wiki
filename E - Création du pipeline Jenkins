@@ -1,0 +1,60 @@
+# Création du pipeline Jenkins
+
+Pour que Jenkins détecte votre projet comme pipeline. Vous devez créer un fichier à la racine de celui-ci portant le nom *Jenkinsfile*.
+
+Exemple de fichier *Jenkinsfile*
+
+    pipeline {
+        agent { 
+            label 'AgentJava'
+        }
+        stages {
+            stage('clean') {
+                steps {
+                    sh 'mvn clean'
+                }
+            }
+            stage('deploy') {
+                steps {
+                    sh 'mvn clean deploy -s ./settings.xml'
+                }
+            }
+
+            stage('docker build') {
+                steps {
+                    echo 'Building Image ...'
+                    sh "docker build . -t 172.16.189.130:8082/edu.mv/maintenance:latest"
+                }
+            }
+
+            stage('push image')
+                steps {
+                    sh "docker login -u deploy-user --password todopass 172.16.189.128:8081"
+                    sh "docker push dlegare/maintenance"
+                }
+            }
+        }
+    }
+
+La mention du label *AgentJava* est importante, car elle donnera le signal à Jenkins de trouver un agent disponible portant ce même nom. On peut créer des agents pour tous les types désirés. Cela dépend de ce qu'on veut exécuter comme projet (Java, Python, C++, PHP, etc.).
+
+Après avoir configuré ce fichier avec vos *stages*, poussez ce fichier dans la branche sur *github* visée et préparez-vous à créer le pipeline dans Jenskins.
+
+# Ajout d'une Job Jenkins à partir du projet dans github.
+
+1. Dans Jenkins, cliquez sur *Nouveau Item*.
+2. Choisissez un nom pour votre pipeline.
+3. Choisissez le type *Pipeline Multibranches*. 
+4. Cliquez sur *OK*.
+5. Dans l'écran suivant, remplissez les champs suivants:
+    Display Name : *Maintenance515 dev*
+    Branch Sources: GitHub
+
+        Repository HTTPS URL: Votre URL pour faire un git clone. xxxyyyzz.git
+
+        Assurez-vous que votre repository est visible (public).
+        Vous n'êtes pas obligés de mettre les crendentials
+
+6. Cliquez ensuite sur Save. Nous n'allons pas ajouter d'autres paramètres pour le moment.
+   
+ 
