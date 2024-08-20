@@ -64,3 +64,21 @@ Après avoir configuré ce fichier avec vos *stages*, poussez ce fichier dans la
 Pour s'assurer que votre projet ne contient pas d'erreur dans le script du pipeline. Il est fortement conseillé de consulté l'historique de sa première exécution.
 
 La plupart du temps, il faut plusieurs essais pour réussir à faire fonctionner l'éxécution de celle-ci. Il est préférable de bien séparer les *stages* de votre script Jenkinfile.
+
+## Identifiant incrémental de build
+
+Chaque fois que Jenkins exécute votre job, un numéro y est associé. Cliquez sur le lien du numéro pour consulter l'historique de son exécution. Vous y observerez également la couleur et un icône pour vous indiquer si ça été exécuté avec succès (vert) ou non (rouge).
+
+Une fois que vous aurez cliqué sur le build (le numéro du build). Vous pouvez consulter l'historique (Console Output), les paramètres du build, rejoué le build (replay), etc.
+
+ ![image](img/jenkins_output_error.png)
+
+ ## Correction de vos erreurs
+
+ Une fois que vous avez fixer une erreur. Il est possible que Jenkins se déclanche automatiquement s'il est relié au notification de github. Sinon, vous pouvez vous-même configurer une cédule ou faire les builds manuellement.
+
+ ## Lancez de nouveau le build
+
+Il est possible de lancer le build de nouveau. Vous verrez alors le nouveau numéro du build. Une fois l'exécution terminée. Vous verrez le statut de celui-ci.
+
+  ![image](img/jenkins_launch_new.png)
