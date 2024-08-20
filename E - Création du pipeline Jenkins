@@ -56,6 +56,11 @@ Après avoir configuré ce fichier avec vos *stages*, poussez ce fichier dans la
         Vous n'êtes pas obligés de mettre les crendentials
 
 6. Cliquez ensuite sur Save. Nous n'allons pas ajouter d'autres paramètres pour le moment.
-   
 
  ![image](img/jenkins_new_job_created.png)
+
+# Consulter l'historique des exécutions de la job de votre projet sur Jenkins
+
+Pour s'assurer que votre projet ne contient pas d'erreur dans le script du pipeline. Il est fortement conseillé de consulté l'historique de sa première exécution.
+
+La plupart du temps, il faut plusieurs essais pour réussir à faire fonctionner l'éxécution de celle-ci. Il est préférable de bien séparer les *stages* de votre script Jenkinfile.
