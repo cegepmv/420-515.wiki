@@ -14,9 +14,57 @@ base” à laquelle est ajouté une suite de modifications.
 Il y a un dépôt commun (Remote) et les contributeurs travaillent sur des versions locales.
 
 
-Lorsqu’un contributeur a réalisé une modification qui est prête à envoyer il pousse (push) celle-ci vers le dépôt, qui en garde la trace avec un identifiant unique. 
+Lorsqu’un contributeur a réalisé une modification qui est prête à l'envoyer, il pousse (push) celle-ci vers le dépôt. Le dépôt garde la trace avec un identifiant unique. 
 
 Git est en fait un gestionnaire de version décentralisé. Il y a 2 dépôts : remote et local. De plus, il maintient une version brouillon (staged, sandbox) sur le poste local.
+
+# Git Commit
+
+Le principe de la commande commit est de déposer les modifications sur une dépôt local. Il faut également être vigilant au niveau de la branche utilisé pour le commit. De plus, il est important de mettre souvent à jour la branche avant de procéder à un commit. 
+
+Lorsqu'on fait la commande commit, on doit y ajouter un message. En entreprise, on joint souvent un identifiant pour référer à la tâche en cours. Après cet identifiant, on peut y mettre une description. Par exemple:
+
+"PRJ-3428: Ajout de tests unitaires sur la méthode du service getClients"
+
+Lorsqu'on relie l'identifiant et les commits, on peut alors connaître le travail effectué dans le code pour une tâche donnée dans le système de gestion des projets (Jira, Clickup, Zoho, Zenhub, Asana, Monday.com, etc.).
+
+# Git Push
+
+La commande *git push* permet de pousser (la branche actuelle de) le local vers le
+remote : git applique alors successivement tous les commit au remote. 
+
+Il est fortement recommandé de faire un git fetch / pull avant de procéder à celui-ci. À moins d'être seul dans ce repository et/ou la branche visée.
+
+# Git Fetch, checkout, pull
+
+La commande git fetch permet de mettre à jour notre dépôt local en récupérant l’
+état courant qui remote. La commande git checkout permet de les appliquer à la
+copie de travail (et donc de les voir).
+
+La commande git pull fait les deux à la fois.
+
+Pensez à vous mettre à jour avant chaque session de travail !
+
+C’est la première chose qu’un développeur fait chaque matin en se mettant u
+travail, dans beaucoup de cas.
+
+# Git status
+
+La commande git status vous permet de connaître l’état courant de vos copies
+locales (les modifications ont-elles été commitées, les fichiers ajoutés, les commit pushé).
+
+Les interface graphiques (dont intelliJ) vous l’indique souvent par des couleurs et
+icones. 
+
+# Git logs
+
+La commande vous permet de voir tous les commits et tous les identifiants (Commit ID) pour chaque commit effectué. Ces commit peuvent être fort utili pour faire d'autres commandes tel que *git revert*, *git cherry-pick* pour ne nommer que celles-ci.
+
+# Git merge
+
+Cette commande permet d'appliquer les changements (fusionner) d'une autre branche à votre branche sélectionnée dans votre repository locale. Il y a souvent des conflits lors d'une fusion. Surtout si vous avez travailler dans un même fichier qu'un ou une de vos collègues. 
+
+Vous devez tenter de résoudre les conflits avec des outils en ligne de commande ou à l'aide d'un interface graphique. C'est une habilité à acquérir avec le temps. C'est parfois très complexe et si l'opération n'est pas effectée avec soin, il peut y avoir injection de bug.
 
 
 # Référence
