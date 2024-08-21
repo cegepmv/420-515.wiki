@@ -53,9 +53,25 @@ Dans le prochain formulaire, entrez des valeurs dans les champs suivants:
         Crendetials
             user1 et mot de passe donné pour cette VM
 
+        Host Key Verification Strategy
+            Non Verifying Verification Strategy
+
+        Advanced
+            Entrez le chemin pour votre commande java. Exemple: /usr/lib/lib/default-java/bin/java
+
+
         Choisissez ces credentials une fois ajouté dans la fenêtre Modal.
+
+ ![image](img/create_jenkins_config.png)
+
+
 
 6. Cliquez sur *enregistré* à la fin.
 
+# Non fonctionnel
  ![image](img/create_jenkins_agent.png)
+
+# Fonctionnel
+ ![image](img/jenkins_agent_fonctionnel.png)
+
 
