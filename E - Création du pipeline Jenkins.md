@@ -82,3 +82,7 @@ Une fois que vous aurez cliqué sur le build (le numéro du build). Vous pouvez 
 Il est possible de lancer le build de nouveau. Vous verrez alors le nouveau numéro du build. Une fois l'exécution terminée. Vous verrez le statut de celui-ci.
 
   ![image](img/jenkins_launch_new.png)
+
+## Assurez-vous d'avoir un agent fonctionnel
+
+Voir [Section Agent](D -Configuration-Jenkins-agent-sur-une-VM-secondaire)
