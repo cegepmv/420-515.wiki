@@ -79,3 +79,26 @@ Création de la PR dans github et approbation de celle-ci par 2 collègues avec 
 2. Faites une PR de dev vers test avec mon nom comme réviseur (reviewer).
 
 Voilà, c'est tout!
+
+# Évaluation
+
+Respect des consignes (technologie demandée): 
+2 points
+
+Pull Request: 
+3 points (1 point chaque PR)
+
+Pertinence des messages dans vos commits (note individuelle): 
+1 point
+
+Pull Request finale: 
+1 point
+
+Fichier .gitignore: 
+1 point
+
+Application fonctionnelle (aucune erreur, démarre): 
+1 point
+
+Documentation (Readme.md): 
+1 point
