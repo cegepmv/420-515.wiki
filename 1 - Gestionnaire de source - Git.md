@@ -28,6 +28,8 @@ Lorsqu'on fait la commande commit, on doit y ajouter un message. En entreprise, 
 
 Lorsqu'on relie l'identifiant et les commits, on peut alors connaître le travail effectué dans le code pour une tâche donnée dans le système de gestion des projets (Jira, Clickup, Zoho, Zenhub, Asana, Monday.com, etc.).
 
+    git commit -m "Votre message"
+
 # Git Push
 
 La commande *git push* permet de pousser (la branche actuelle de) le local vers le
@@ -66,6 +68,24 @@ Cette commande permet d'appliquer les changements (fusionner) d'une autre branch
 
 Vous devez tenter de résoudre les conflits avec des outils en ligne de commande ou à l'aide d'un interface graphique. C'est une habilité à acquérir avec le temps. C'est parfois très complexe et si l'opération n'est pas effectée avec soin, il peut y avoir injection de bug.
 
+    // on va sur la branche master
+    git checkout master
+
+    // on merge hotfix dans master
+    git merge hotfix
+
+# Git stash
+
+Lorsque vous voulez sauvegarder l'état actuel de votre répertoire de travail. C'est possible de le faire avec git stash et de revenir à un répertoire de travail propre sans ces modifications. Vous pourrez ensuite récupérer ce travail en utilisant le nom que vous lui aurez donné. Vous pouvez en avoir plusieurs sauvegardés dans une liste. 
+
+    // Sauvegarder les changements courrants.
+    git stash
+
+    // Récupérer les changements précédents.
+    git stash pop
+
+    // Voir la liste des stash
+    git stash list
 
 # Référence
 

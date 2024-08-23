@@ -1,37 +1,39 @@
 # Laboratoire Git (avec GitHub)
 
-Mise en contexte. En équipe de 3 étudiants, vous aurez à jouer des rôles différents. L'objectif est de préparer la promotion d'une livraison fictive pour le stade de tests. Chaque étudiant devra faire un changement à une branche de développement pour ensuite créer un pull request vers la branche de test.
+Mise en contexte. En équipe de 3 étudiants, vous aurez à jouer des rôles différents. L'objectif est de préparer la promotion d'une livraison fictive pour le stade de tests. Chaque étudiant(e) devra faire un changement à une branche de développement pour ensuite créer un pull request vers la branche de test.
 
 # Création du projet de départ
 
-1. Création du projet à partir de Spring Initializr
+1. Configurer votre user.name et user.email à l'aide de la commande git config.
+
+2. Création du projet à partir de Spring Initializr
 ![image](img/springinitilizer.png)
     Choisir Maven, Spring Boot 3.3.2, Jar, Java 17.
 
-2. Ajoutez les dépendances de votre choix.
+3. Ajoutez les dépendances de votre choix.
    Suggestion: Lombok, Spring Reactive Web, etc.
 
-3. Cliquez sur Generate pour récupérer votre projet gabarit.
+4. Cliquez sur Generate pour récupérer votre projet en format zip.
 
-4. Créez le repository dans github.
+5. Créez le repository dans github. Donnez-lui le nom du cours avec le numéro de votre équipe.
+   
+   420-515-EQUIPE-1
 
 6. Récupérer votre repository vide à partir de la commande git clone *adresseici*.
-
-7. Configurer votre user.name et user.email à l'aide de la commande git config.
 
 Initialisez votre projet.
 
 Créer un fichier *.gitignore* pour exclure les fichiers non répertoriés.
 
-Dans le répertoire du projet (.git) exécutez la commande: 
+Dans le répertoire du projet qui contient le fichier .git exécutez la commande: 
 
     git init.
 
-Ajoutez les fichiers.
+Ajoutez les fichiers (de votre zip récupéré des étapes 2 à 4).
 
     git add .
 
-Créer un commit avec un message.
+Créer un commit avec un message (un membre seulement dans votre équipe).
 
     git commit -m "Début du projet"
 
@@ -39,32 +41,41 @@ Validez l'historique.
 
     git logs
 
-Poussez vos changements sur le repository remote.
+Poussez vos changements sur le repository remote (exemple si votre branche principale est master).
 
-    git push
+    git push origin master
 
 
 
 # Création de toutes les branches
 
-Création des branches, dev, changement1, changement2, changement3 et test.
+1. Créer une branche *dev*, *test* à partir de votre branche racine (master ou main).
 
-Les branches suivantes changement1, changement2 et changement3 seront créées à partir de la branche dev. Par la suite, chacun des étudiants devront faire un PR vers dev avec leur branche changementX. Après l'acceptation de celle-ci, un merge aura lieu. 
+2. Créer 3 branches de changement à partir de la branche dev: changement1, changement2 et changement3.
 
-# Modification individuelle
+3. Récupérer votre branche respective.
+   
+4. Créer ou modifier un fichier sur votre branche de changement.
 
-Pour les 2 autres étudiants, ils devront être vigilants et récupérer les changements de la branche dev qui a nouvellement été mise à jour. Ils devront utiliser la commande git pull pour se faire et effectuer un merge au besoin.
+5. Poussez vos changements sur le repository remote.
 
-    git checkout dev
+6. Chaque étudiant(e) doit faire un *Pull Request* vers *dev* à partir de la branche *changementX*. Ajoutez vos 2 collègues comme réviseur (reviewer). Assignez la PR à votre nom.
 
-    git pull
+Vous serez en mesure de voir les changements entre les deux branches.
 
-    git checkout changement1
+Conseil: Assurez-vous de mettre à jour vos branches locales avec les branches remote le plus souvent possible (*git pull*).
 
-    git merge dev
+7. Après l'acceptation de celle-ci par vos pairs, un merge sera fait.
+
 
 # Faire la PR dans github
 
-Création de la PR dans github et approbation de celle-ci par 2 collègues avec ou sans commentaire.
+Création de la PR dans github et approbation de celle-ci par 2 collègues avec ou sans commentaire. Les 3 étudiants doivent être des collaborateurs dans le répository *420-515-EQUIPE-X*.
 
+# Remise
 
+1. Ajouter mon code d'utilisateur à votre repository domleg45.
+
+2. Faites une PR de dev vers test avec mon nom comme réviseur (reviewer).
+
+Voilà, c'est tout!
