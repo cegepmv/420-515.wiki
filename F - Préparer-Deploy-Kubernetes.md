@@ -186,7 +186,7 @@ Voir  vi ~/.minikube/machines/minikube/config.json
             "EngineOptions": {
                 "InsecureRegistry": [ 
                     "X.X.X.X",
-                    "Y.Y.Y.Y"  
+                    "172.16.189.130/32"  
                     ]}
 
 Cela doit contenir votre repository avec cidr.

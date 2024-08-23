@@ -86,3 +86,8 @@ Il est possible de lancer le build de nouveau. Vous verrez alors le nouveau num�
 ## Assurez-vous d'avoir un agent fonctionnel
 
 Voir [Section Agent](D -Configuration-Jenkins-agent-sur-une-VM-secondaire)
+
+
+# Création du docker-compose Jenkins local
+
+Référence: https://www.cloudbees.com/blog/how-to-install-and-run-jenkins-with-docker-compose

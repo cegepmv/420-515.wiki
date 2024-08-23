@@ -27,3 +27,13 @@ Repartir le service docker
     sudo docker info
 
 Référence: https://medium.com/codemonday/setup-nexus-oss-on-docker-as-docker-registry-for-learning-748c23f0b951
+
+
+# Mise à jour du fichier settings.xml
+
+Ajouter votre nouveau id pour le serveur *dev-docker*
+
+# Mise à jour du fichier pom.xml
+
+Ajouter le nouveau *repository* et *snapshotRepository* pour votre *dev-docker*.
+

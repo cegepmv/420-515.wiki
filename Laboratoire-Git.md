@@ -74,11 +74,11 @@ Création de la PR dans github et approbation de celle-ci par 2 collègues avec 
 
 # Remise
 
-1. Ajouter mon code d'utilisateur à votre repository domleg45.
+1. Ajouter mon code d'utilisateur à votre repository *domleg45*.
 
 2. Faites une PR de dev vers test avec mon nom comme réviseur (reviewer).
 
-Voilà, c'est tout!
+Voilà, c'est tout! 
 
 # Évaluation
 

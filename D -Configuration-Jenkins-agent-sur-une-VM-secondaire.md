@@ -17,6 +17,28 @@ Ajout de Maven
 
     sudo apt install maven -y
 
+# Ajout pour exception Nexus http
+
+Ajout fichier pour repository insécure (non-https). 
+
+sudo vi /etc/docker/daemon.json
+
+    {
+    "insecure-registries" : [ "172.16.189.130:8082", "172.16.189.130:8081" ]
+    }
+
+Modification du fichier pour minikube config (ajout d'une adresse cidr)
+
+sudo vi ~/.minikube/machines/minikube/config.json 
+
+      "HostOptions" 
+            "EngineOptions": {
+                "InsecureRegistry": [ 
+                    "X.X.X.X",
+                    "172.16.189.130/32"  
+                    ]}
+
+
 # Ajout de la connexion vers cette VM dans Jenkins
 
 Connexion sur adresseIp:8080
@@ -73,5 +95,17 @@ Dans le prochain formulaire, entrez des valeurs dans les champs suivants:
 
 # Fonctionnel
  ![image](img/jenkins_agent_fonctionnel.png)
+
+
+ # Création du namespace visé sur l'agent
+
+    minikube kubectl -- create namespace demomaintenance
+
+# Ajout des credentials
+
+    minikube kubectl -- create secret docker-registry regcred --docker-server=172.16.189.130:8082 --docker-username=deploy-user --docker-password=Pass123! --docker-email=de@deploy.com --namespace=demomaintenance
+
+
+
 
 
