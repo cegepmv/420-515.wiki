@@ -1,6 +1,13 @@
 # Laboratoire Git (avec GitHub)
 
-Mise en contexte. En équipe de 3 étudiants, vous aurez à jouer des rôles différents. L'objectif est de préparer la promotion d'une livraison fictive pour le stade de tests. Chaque étudiant(e) devra faire un changement à une branche de développement pour ensuite créer un pull request vers la branche de test.
+Mise en contexte. En équipe de 3 étudiants, vous aurez à jouer des rôles différents. L'objectif est de préparer la promotion d'une livraison fictive pour le stade de tests. Chaque étudiant(e) devra faire un changement à une branche de développement pour ensuite créer un pull request vers la branche de release.
+
+# Notion Gitflow
+
+S'inspirant de Gitflow, nous serons appelés à suivre un standard très utilisé dans le marché.
+
+Référence:
+https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 
 # Création du projet de départ
 
@@ -49,7 +56,7 @@ Poussez vos changements sur le repository remote (exemple si votre branche princ
 
 # Création de toutes les branches
 
-1. Créer une branche *dev*, *test* à partir de votre branche racine (master ou main).
+1. Créer une branche *dev*, *release* à partir de votre branche racine (master ou main).
 
 2. Créer 3 branches de changement à partir de la branche dev: changement1, changement2 et changement3.
 
@@ -76,7 +83,7 @@ Création de la PR dans github et approbation de celle-ci par 2 collègues avec 
 
 1. Ajouter mon code d'utilisateur à votre repository *domleg45*.
 
-2. Faites une PR de dev vers test avec mon nom comme réviseur (reviewer).
+2. Faites une PR de dev vers *release* avec mon nom comme réviseur (reviewer).
 
 Voilà, c'est tout! 
 
