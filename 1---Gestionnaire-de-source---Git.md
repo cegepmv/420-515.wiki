@@ -47,7 +47,7 @@ La commande git pull fait les deux à la fois.
 
 Pensez à vous mettre à jour avant chaque session de travail !
 
-C’est la première chose qu’un développeur fait chaque matin en se mettant u
+C’est la première chose qu’un développeur fait chaque matin en se mettant au
 travail, dans beaucoup de cas.
 
 # Git status
