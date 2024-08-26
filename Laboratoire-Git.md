@@ -34,7 +34,7 @@ Créer un fichier *.gitignore* pour exclure les fichiers non répertoriés.
 
 Dans le répertoire du projet qui contient le fichier .git exécutez la commande: 
 
-    git init.
+    git init
 
 Ajoutez les fichiers (de votre zip récupéré des étapes 2 à 4).
 
@@ -46,7 +46,7 @@ Créer un commit avec un message (un membre seulement dans votre équipe).
 
 Validez l'historique.
 
-    git logs
+    git log
 
 Poussez vos changements sur le repository remote (exemple si votre branche principale est master).
 
