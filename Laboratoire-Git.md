@@ -52,6 +52,8 @@ Poussez vos changements sur le repository remote (exemple si votre branche princ
 
     git push origin master
 
+Pour le reste des opérations dans le laboratoire, tentez de les faire dans une console / ligne de commande. La seule exception est pour la résolution des conflits. Dans ce cas précis, il est préférable d'avoir les bons outils visuels.
+
 
 
 # Création de toutes les branches
@@ -79,6 +81,10 @@ Conseil: Assurez-vous de mettre à jour vos branches locales avec les branches r
 
 Création de la PR dans github et approbation de celle-ci par 2 collègues avec ou sans commentaire. Les 3 étudiants doivent être des collaborateurs dans le répository *420-515-EQUIPE-X*.
 
+# Faire le merge de la PR manuellement
+
+Tentez de faire la commande dans la console au lieu de la faire avec un aide graphique (GUI). Il est important de faire l'exercise pour comprendre les commandes de base git. Lorsque vos opérations seront sur des serveurs. Il arrive que les interfaces graphiques ne soient pas disponible.
+
 # Remise
 
 1. Ajouter mon code d'utilisateur à votre repository *domleg45*.
@@ -94,6 +100,7 @@ Respect des consignes (technologie demandée):
 
 Pull Request: 
 3 points (1 point chaque PR)
+
 
 Pertinence des messages dans vos commits (note individuelle): 
 1 point

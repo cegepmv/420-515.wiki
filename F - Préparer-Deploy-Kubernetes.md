@@ -151,12 +151,16 @@ Valider les pods créés
 
     minikube kubectl -- get pods -A
 
+Vous devriez votre le nom de votre pod et service avec la mention *created*.
+   ![image](img/kubecreated.png)
+
 Valider les logs
 
-    minikube kubectl -- logs nomdupodcomplet
+    minikube kubectl -- logs nomdupodcomplet --namespace=demomaintenance
 
-Vous devriez votre le nom de votre deployement et service avec la mention *created*.
-   ![image](img/kubecreated.png)
+![image](img/app_started.png)
+
+
 
 Autrement, si vous avez une erreur dans votre image *errimagepull* ou *imagepullbackoff*
     https://sysdig.com/blog/kubernetes-errimagepull-imagepullbackoff/    
