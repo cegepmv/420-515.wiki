@@ -14,17 +14,21 @@ Entrez la commande pour savoir sur quelle adresse le service loadbalancer mainte
 
 # Proxy
 
-    minikube kubectl -- proxy --port=8080
+Commande pour créer un proxy avec la commande *kubectl*.
+
+    minikube kubectl -- proxy --port=8080 --namespace=demomaintenance
 
 
 # Valider la version du api
 
-    curl htt:/localhost:8080/api
+    curl http:/localhost:8080/api
 
 Vous devriez voir l'adresse du serveur dans le champs *serverAddress*.
 
 # Trouver le port et l'adresse du service avec minikube
 
 minikube service maintenance --url --namespace=demomaintenance
+
+ou
 
 minikube kubectl -- describe serivces maintenance --namespace=demomaintenance
