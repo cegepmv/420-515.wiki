@@ -10,7 +10,7 @@
 
 3. Build du docker
 
-    sudo docker build . -t maintenance:0.0.5
+    sudo docker build . -t maintenance:0.0.8
 
 # Valider l'Application localement avant de déployer
 

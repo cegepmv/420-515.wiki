@@ -42,7 +42,7 @@ CoreDNS is running at https://192.168.49.2:8443/api/v1/namespaces/kube-system/se
 
 # ConfigMap
 
-Le ConfigMap est un emplacement pour sauvegarder la configuration qui sera utilisé dans le conteneur au moment de l'exécution de celui-ci (runtime)
+Le ConfigMap est un emplacement pour sauvegarder la configuration qui sera utilisé dans le conteneur au moment de l'exécution de celui-ci (runtime).
 
 Il sera composé d'une liste de clef et valeur (key:value). Il est limité à 1 Mo en espace.
 
@@ -54,7 +54,7 @@ Vous pouvez mettre dans ce ConfigMap
    
 *Ne pas mettre de données sensibles tel que des mots de passe et des clés secretes dans les configMap*.
 
-Il est utilise de créer un ConfigMap par environnement (dev, test et prod).
+Il est utilise de créer un ConfigMap par environnement (dev, test et prod). Par exemple, dans mes fichiers yaml actuel. L'adresse IP est *hardcodé*. Il faudrait la mettre dans les variables d'environnement du configMap pour que ce soit facile à porter d'un environnement à l'autre.
 
 Créer à partir de la ligne de commande et à partir d'un fichier.
 

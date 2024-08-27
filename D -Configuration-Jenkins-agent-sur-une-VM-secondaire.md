@@ -2,18 +2,18 @@
 
 Démarrer une 2ième VM dans VMWare (fournit dans le cours)
 
-Mise à jour de la VM pour l'agent Jenkins
+## Mise à jour de la VM pour l'agent Jenkins
     
     sudo apt update
 
-Ajout de Java
+## Ajout de Java
 
     sudo apt install default-jre
 
 Reférence:
 https://opensource.com/article/19/11/install-java-linux
 
-Ajout de Maven
+## Ajout de Maven
 
     sudo apt install maven -y
 
@@ -27,7 +27,7 @@ sudo vi /etc/docker/daemon.json
     "insecure-registries" : [ "172.16.189.130:8082", "172.16.189.130:8081" ]
     }
 
-Modification du fichier pour minikube config (ajout d'une adresse cidr)
+Modification du fichier pour minikube config (ajout d'une adresse cidr).
 
 sudo vi ~/.minikube/machines/minikube/config.json 
 
@@ -45,7 +45,7 @@ Connexion sur adresseIp:8080
 
 1. Entrez votre usager (admin) et le mot de passe temporaire local pour la VM.
 
-2. Cliquez sur *Adminitrer Jenkins*.
+2. Cliquez sur *Administrer Jenkins*.
 
 3. Cliquez sur *Nodes*.
 
@@ -88,7 +88,7 @@ Dans le prochain formulaire, entrez des valeurs dans les champs suivants:
 
 
 
-6. Cliquez sur *enregistré* à la fin.
+6. Cliquez sur *enregistrer* à la fin.
 
 # Non fonctionnel
  ![image](img/create_jenkins_agent.png)
