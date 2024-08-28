@@ -40,8 +40,14 @@ Nexus est accessible sur le port 8081 (non sécurisé)
 
 # Mise à l'arrêt
 
-Pour la VM principal: sudo docker-compose down
+Pour la VM principal: 
+
+sudo docker-compose down
+
 minikube stop
+
 Pour l'agent: sudo service docker restart
+
 sudo systemctl stop docker
+
 sudo shutdown -h now
