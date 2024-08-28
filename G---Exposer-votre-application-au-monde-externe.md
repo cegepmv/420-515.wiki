@@ -31,4 +31,4 @@ minikube service maintenance --url --namespace=demomaintenance
 
 ou
 
-minikube kubectl -- describe serivces maintenance --namespace=demomaintenance
+minikube kubectl -- describe services maintenance --namespace=demomaintenance
