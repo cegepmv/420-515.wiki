@@ -62,6 +62,16 @@ Les outils tel que Eclipse, NetBeans ou IntelliJ ont maintenant une façon commu
 
 Les outils tel que Nexus permettent de faire des recherches et de filtrer les artefacts. Toute l'information du projet se trouve dans le pom.xml.
 
+# Recherche des librairies
+
+Pour faire une recherche dans les librairies qui se sont déposées dans votre dépôt local. On doit utiliser les commandes suivantes:
+
+    mvn dependency:tree
+
+
+![image](img/mvndependencytree.png)
+
+
 
 # Comparatif
 

@@ -156,7 +156,7 @@ Vous devriez votre le nom de votre pod et service avec la mention *created*.
 
 Valider les logs
 
-    minikube kubectl -- logs nomdupodcomplet --namespace=demomaintenance
+    minikube kubectl -- logs maintenance-54cfb94475-6ghlr --namespace=demomaintenance
 
 ![image](img/app_started.png)
 

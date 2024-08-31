@@ -12,23 +12,116 @@ Entrez la commande pour savoir sur quelle adresse le service loadbalancer mainte
 
     minikube kubectl -- get service maintenance --namespace=demomaintenance
 
-# Proxy
+Vous devriez voir l'adresse qui a été créé pour le load balancer. Prennez l'adresse en question et ajoutez l'information de l'actuator.
 
-Commande pour créer un proxy avec la commande *kubectl*.
+    curl 192.168.49.2:30169/actuator/health
 
-    minikube kubectl -- proxy --port=8080 --namespace=demomaintenance
+Résultat:
+
+    {"status":"UP","groups":["liveness","readiness"]} 
+
+Ceci donne l'information que votre API est connecté et fonctionne bien à l'interne. 
 
 
-# Valider la version du api
+# Exposer un service à l'externe
 
-    curl http:/localhost:8080/api
+Valider la commande suivante pour trouver si la valeur EXTERNAL-IP est présente.
 
-Vous devriez voir l'adresse du serveur dans le champs *serverAddress*.
+     minikube kubectl -- get services maintenance --namespace=demomaintenance
 
-# Trouver le port et l'adresse du service avec minikube
 
-minikube service maintenance --url --namespace=demomaintenance
+![image](img/externalIp.png)
 
-ou
 
-minikube kubectl -- describe services maintenance --namespace=demomaintenance
+
+# Commande pour voir l'adresse externe
+
+    minikube kubectl -- get svc --namespace=demomaintenance
+
+Testez cette adresse avec une commande curl sur le serveur
+
+    curl 10.99.87.252:8080/actuator/health
+
+# Ingress
+
+
+## Installation Ingress pour Minikube
+
+    minikube addons enable ingress
+
+![image](img/addingress.png)
+
+## Valider la création
+
+    minikube kubectl -- get pods -n ingress-nginx
+
+![image](img/validationingress.png)
+
+## Ajout Minikube comme serveur dns
+
+    minikube addons enable ingress-dns
+
+## Changement adresse 
+
+Ouvrez le fichier sudo vi /etc/resolv.conf 
+
+et remplacer l'adresse ip par celle que vous obtenez avec la commande minikube ip.
+
+    sudo vi /etc/resolv.conf 
+
+![image](img/ipchange.png)
+
+
+## Ajout ingress service
+
+Ajout du yaml dans votre projet:
+
+    apiVersion: networking.k8s.io/v1
+    kind: Ingress
+    metadata:
+    name: maintenance
+    spec:
+    ingressClassName: nginx
+    rules:
+        - host: maintenance.example
+        http:
+            paths:
+            - path: /
+                pathType: Prefix
+                backend:
+                service:
+                    name: maintenance
+                    port:
+                    number: 8080
+
+
+Valider que le service fonctionne.
+
+    minikube kubectl -- describe ing maintenance --namespace=demomaintenance
+
+# Ajout hosts localement
+ Dans /etc/hosts ajouter la ligne suivante:
+
+    192.168.49.2    maintenance.example
+
+Remplacez 192.168.49.2 par votre ip -> minikube ip
+
+# Valider votre nouveau hostname
+
+    curl maintenance.example/actuator/health
+
+![image](img/validernouveauhost.png)
+
+
+# Extra - Effacer service
+
+Par exemple, si vous voulez effacer le service *maintenanceextra*.
+
+    minikube kubectl -- delete service maintenanceextra --namespace=demomaintenance
+
+
+# Reference:
+
+https://minikube.sigs.k8s.io/docs/handbook/accessing/
+
+https://minikube.sigs.k8s.io/docs/handbook/addons/ingress-dns/#Linux
