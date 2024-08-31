@@ -71,7 +71,17 @@ Pour faire une recherche dans les librairies qui se sont déposées dans votre d
 
 ![image](img/mvndependencytree.png)
 
+# Où sont les librairies sur le dépôt local?
 
+Selon vos configurations, cet emplacement peut être modifié dans le fichier settings.xml. Par défaut, les librairies qui sont téléchargées seront dans ce chemin: *~/.m2/repository*.
+
+# Comment configurer les dépôts central
+
+Dans le répertoire .m2 de votre répertoire utilisateur. Vous devriez avoir un fichier qui se nomme settings.xml. Sinon, vous pouvez le créer pour configurer vous-même les différents dépôts externes nécessaires à votre projet.
+
+![image](img/maven-repositories.png)
+
+Source: https://maven.apache.org/repositories/index.html
 
 # Comparatif
 
