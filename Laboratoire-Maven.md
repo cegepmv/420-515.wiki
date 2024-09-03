@@ -9,7 +9,11 @@ Un ancien projet doit être migré sur un nouveau serveur. Étant donné l'âge 
 
 # Le projet
 
-TODO
+[Ancien projet](https://github.com/domleg45/cls515-labmaven)
 
 # Les technologies visées
 
+- Spring Framework
+- Webflux
+- Spring Boot 3.X
+- Java 17+
