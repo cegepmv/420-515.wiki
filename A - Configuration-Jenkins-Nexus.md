@@ -26,5 +26,20 @@
 1. Ajouter l'adresse url de votre repository.
 2. Ajouter l'utilisateur et le mot de passe que vous venez de créer.
 
+# Utilisation de variable d'environnement (plugin Jenkins)
+
+Installer le plugin *envinject* en allant dans *Administrer Jenkins* -> *Plugins*.
+
+Faites une recherche de plugin disponible avec le mot clef suivant: *envinject*.
+
+Ensuite, ajoutez également *pipeline-build-step*.
 
 
+
+
+
+## Configurer le Nexus dans les variables du Node de l'agent
+
+Dans le node de votre agent et de votre contrôleur, ajoutez la variable d'environnement NEXUS_1 avec l'adresse et le port de votre dépôt de type docker dans Nexus.
+
+![image](img/varEnvNexus.png)

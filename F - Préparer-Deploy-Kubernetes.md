@@ -173,6 +173,9 @@ Autrement, si vous avez une erreur dans votre image *errimagepull* ou *imagepull
 
     minikube kubectl -- delete ns demomaintenance
 
+
+
+
 # Commande pour MiniKube
 
     minikube ip
