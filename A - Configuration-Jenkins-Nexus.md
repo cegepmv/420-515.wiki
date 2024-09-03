@@ -34,8 +34,7 @@ Faites une recherche de plugin disponible avec le mot clef suivant: *envinject*.
 
 Ensuite, ajoutez également *pipeline-build-step*.
 
-
-
+Finalement, ajoutez également *Pipeline Utility Steps* pour lire les fichiers maven (pom artifact, version).
 
 
 ## Configurer le Nexus dans les variables du Node de l'agent

@@ -87,6 +87,21 @@ Lorsque vous voulez sauvegarder l'état actuel de votre répertoire de travail. 
     // Voir la liste des stash
     git stash list
 
+# Meilleures pratiques
+
+1. Ne pas laisser les branches inactives. Effacer votre branche de *bugfix* ou de *fonctionnalité* si vous avez terminé.
+
+2. Ne pas prendre les branches pour plusieurs fonctionnalités. *Séparez vos tâches* en plus petites et faites des commits *plus souvent*.
+
+3. Récupérer la branche parent le plus souvent possible. Soit en faisant un merge ou en faisant des rebases.
+
+4. Communiquez avec votre équipe vos intentions! Ne travaillez pas sur les mêmes modules si possible. 
+
+5. Dans chaque Pull Request. Vous devriez ajouter des tests unitaires si vous avez travaillé sur une fonctionnalité ou un fix.
+
+
+
+
 # Référence
 
 Richard E. Silverman (2013), Git Pocket Guide, O'Reilly
