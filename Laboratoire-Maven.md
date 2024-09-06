@@ -11,9 +11,24 @@ Un ancien projet doit être migré sur un nouveau serveur. Étant donné l'âge 
 
 [Ancien projet](https://github.com/domleg45/cls515-labmaven)
 
-# Les technologies visées
 
-- Spring Framework
+
+# Objectifs et évaluations
+
+## Migrer vers ces technologies (30%)
+
+- Spring Framework 6
 - Webflux
-- Spring Boot 3.X
+- Spring Boot 3.3.X
 - Java 17+
+
+# Fix bug sur la compilation (30%)
+
+- Exécution avec succès sur 2 requêtes après le fix.
+- Voir la définition des 2 requests.
+
+# Fix pour les tests unitaires. (20%)
+
+- Ajout de couverture de tests unitaires
+
+# Participation individuelle et amélioration de l'application (20%)
