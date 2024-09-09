@@ -17,9 +17,9 @@ Un ancien projet doit être migré sur un nouveau serveur. Étant donné l'âge 
 À partir des versions actuelles dans le pom.xml, vous devez migrer celles-ci vers les versions ci-bas. 
 
 - Spring Framework 6
-- Webflux
 - Spring Boot 3.3.X
 - Java 17+
+- Webflux (optionel)
 
 ## Fix bug sur la compilation (30%)
 
