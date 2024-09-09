@@ -21,15 +21,15 @@ Un ancien projet doit être migré sur un nouveau serveur. Étant donné l'âge 
 - Spring Boot 3.3.X
 - Java 17+
 
-# Fix bug sur la compilation (30%)
+## Fix bug sur la compilation (30%)
 
 - Exécution avec succès sur 2 requêtes GET et POST après le fix.
 
-# Fix pour les tests unitaires. (20%)
+## Fix pour les tests unitaires. (20%)
 
 - Ajout de couverture de tests unitaires pour le code actuel. Plus le pourcentage sera élevé. Plus vous aurez de chance d'avoir les 20% dédié pour cette amélioration.
 
-# Participation individuelle et amélioration de l'application (20%)
+## Participation individuelle et amélioration de l'application (20%)
 
 - Participez, partagez-vous bien les tâches. 
 - Créez les branches selon le principe gitflow.
