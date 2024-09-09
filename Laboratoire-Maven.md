@@ -9,7 +9,7 @@ Un ancien projet doit être migré sur un nouveau serveur. Étant donné l'âge 
 
 # Le projet
 
-[Ancien projet](https://github.com/domleg45/cls515-labmaven)
+À venir!
 
 # Objectifs et évaluations
 
