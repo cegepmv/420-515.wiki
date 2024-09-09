@@ -11,11 +11,10 @@ Un ancien projet doit être migré sur un nouveau serveur. Étant donné l'âge 
 
 [Ancien projet](https://github.com/domleg45/cls515-labmaven)
 
-
-
 # Objectifs et évaluations
 
 ## Migrer vers ces technologies (30%)
+À partir des versions actuelles dans le pom.xml, vous devez migrer celles-ci vers les versions ci-bas. 
 
 - Spring Framework 6
 - Webflux
@@ -24,11 +23,13 @@ Un ancien projet doit être migré sur un nouveau serveur. Étant donné l'âge 
 
 # Fix bug sur la compilation (30%)
 
-- Exécution avec succès sur 2 requêtes après le fix.
-- Voir la définition des 2 requests.
+- Exécution avec succès sur 2 requêtes GET et POST après le fix.
 
 # Fix pour les tests unitaires. (20%)
 
-- Ajout de couverture de tests unitaires
+- Ajout de couverture de tests unitaires pour le code actuel. Plus le pourcentage sera élevé. Plus vous aurez de chance d'avoir les 20% dédié pour cette amélioration.
 
 # Participation individuelle et amélioration de l'application (20%)
+
+- Participez, partagez-vous bien les tâches. 
+- Créez les branches selon le principe gitflow.
