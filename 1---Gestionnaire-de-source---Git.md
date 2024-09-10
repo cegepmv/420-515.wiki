@@ -108,6 +108,7 @@ Lorsque vous voulez sauvegarder l'état actuel de votre répertoire de travail. 
 
 5. Dans chaque Pull Request. Vous devriez ajouter des tests unitaires si vous avez travaillé sur une fonctionnalité ou un fix.
 
+6. Avant le jour de la mise en production. Vous devriez créer un branche à partir du main ou master. Donnez-lui le nom de MEP_4OCT_24 par exemple. Effectuez le merge de la branche RELEASE visée vers la branche de la copie de la production MEP_4OCT_24. Assurez-vous de bien merger tous les éléments. Testez que votre branche fonctionne et qu'elle est bien compilée. Le jour J de la mise en production. Mergez cette branche vers la production. Les conflits auront déjà été résolus! Bingo. 
 
 # Gitflow
 
