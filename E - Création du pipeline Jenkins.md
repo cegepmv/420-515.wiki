@@ -87,7 +87,38 @@ Il est possible de lancer le build de nouveau. Vous verrez alors le nouveau num�
 
 Voir [Section Agent](D -Configuration-Jenkins-agent-sur-une-VM-secondaire)
 
+# Plugins installés pour notre pipeline
+
+Dans Jenkins -> Administrer Jenkins -> Plugins, assurez-vous d'avoir installer tous ces plugins:
+
+Docker Commons Plugin
+
+Docker Pipeline
+
+Git
+
+Git client plugin
+
+GitHub
+
+GitHub API Plugin
+
+GitHub Branch Source
+
+Coverage Plugin
+
+Environment Injector Plugin
+
+Pipeline
+
+Pipeline Utility Steps
+
+SSH Agent Plugins
+
+
+
 
 # Création du docker-compose Jenkins local
 
 Référence: https://www.cloudbees.com/blog/how-to-install-and-run-jenkins-with-docker-compose
+
