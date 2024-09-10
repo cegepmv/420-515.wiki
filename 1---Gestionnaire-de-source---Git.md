@@ -109,7 +109,13 @@ Lorsque vous voulez sauvegarder l'état actuel de votre répertoire de travail. 
 5. Dans chaque Pull Request. Vous devriez ajouter des tests unitaires si vous avez travaillé sur une fonctionnalité ou un fix.
 
 
+# Gitflow
 
+Pour maintenir une certain cohésion en entreprise, un modèle de branche a été proposé. Il implique de séparer les branches de développement et les branches primaires qui sont déployés dans multiples environnements.
+
+Source:
+
+https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 
 # Référence
 
