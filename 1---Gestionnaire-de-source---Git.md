@@ -74,6 +74,15 @@ Vous devez tenter de résoudre les conflits avec des outils en ligne de commande
     // on merge hotfix dans master
     git merge hotfix
 
+# Git Rebase
+
+Le rebase consiste à changer la base de votre branche d'un commit vers un autre, donnant l'illusion que vous avez créé votre branche à partir d'un commit différent.
+
+ ![image](img/gitrebase.svg)
+
+    git rebase <base>
+
+
 # Git stash
 
 Lorsque vous voulez sauvegarder l'état actuel de votre répertoire de travail. C'est possible de le faire avec git stash et de revenir à un répertoire de travail propre sans ces modifications. Vous pourrez ensuite récupérer ce travail en utilisant le nom que vous lui aurez donné. Vous pouvez en avoir plusieurs sauvegardés dans une liste. 

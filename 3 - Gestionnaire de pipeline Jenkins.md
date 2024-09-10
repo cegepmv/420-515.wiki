@@ -22,3 +22,41 @@ Il existe de plus en plus d'outils efficaces sur le marché, tel que GitHub Acti
 
 7. Orienté code. Les pipelines Jenkins sont définies avec du code. On peut configurer un pipeline avec du YAML/XML ou des fichiers scripts Groovy. On peut sauvegarder ces configurations dans les sources directement.
 
+# Création d'un pipeline
+
+Il existe plusieurs façons de créer un pipeline. On peut fournir un fichier *jenkinsfile* qui contient le code pour exécuter le pipeline. Il est possible de coder directement dans l'interface web de Jenkins.
+
+Dans notre cas, nous allons nous concentrer sur le fichier fournit à partir du code source. En fournissant le fichier via notre dépôt github, Jenkins va automatiquement détecter les étapes du pipeline.
+
+## Étapes / Stages
+
+Dans un pipeline Jenkins, il faut séparer les étapes par stage. Chaque stage réprésente une étape. Que ce soit compiler, tester, déployer ou déposer du code sur un dépôt. C'est le développeur de l'application qui décide des stages.
+
+## Plugins
+
+Vous devez installer tous les plugins spécifiques au technologies utilisées. Si vous décidez d'utiliser par exemple Maven et Java. Vous devez accéder aux paramètres de configuration de Jenkins et d'y ajouter les plugins pour Java et Maven au minimum. 
+
+## Agent
+
+Jenkins agit comme contrôleur et distribue les tâches à ses *noeuds* ou si vous voulez, ses agents. Si vous spécifier un agent pour exécuter un pipeline, vous devez vous assurez qu'il est bien identié. Dans Jenkins, l'agent est identifié par un *label*. De plus, l'agent doit contenir les logiciels pour exécuter vos commandes. Si par exemple, on utilise Java et Maven, vous devez l'avoir installé sur l'agent Jenskins.
+
+Il est fortement recommandé de ne pas exécuter les pipelines sur le contrôleur. 
+
+## Exemple de pipeline simple dans plusieurs langages
+
+Voici un exemple de pipeline en python:
+
+    /* Requires the Docker Pipeline plugin */
+    pipeline {
+        agent { docker { image 'python:3.12.6-alpine3.20' } }
+        stages {
+            stage('build') {
+                steps {
+                    sh 'python --version'
+                }
+            }
+        }
+    }
+
+https://www.jenkins.io/doc/pipeline/tour/hello-world/
+

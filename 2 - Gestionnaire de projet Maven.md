@@ -6,9 +6,15 @@ En fait, Maven peut fournir plusieurs fonctionnalités en plus de compiler et de
 
 Il permet également de gérer plusieurs buts (goals) distincts et gérer le cycle de vie d'une application.
 
+
+
 # Configuration
 
-Le fichier de base de configuration de Maven est le pom.xml.
+## Project Object Model (POM)
+
+Maven est configuré à partir d'un fichier XML ayant pour nom pom.xml. 
+
+## Structure des répertoires
 
 Le standard de Maven assume que les sources seront dans ${baseDir}/src/main/java. Les ressources seront dans ${baseDir}/src/main/resources. Enfin, les tests seront dans ${baseDir}/src/test.
 
@@ -16,6 +22,11 @@ Le résultat du build sera dans le répertoire ${baseDir}/target. Par défaut, l
 
 Notez que les configurations mentionnées ci-haut peuvent être modifiées. 
 
+![image](img/Maven_CoC.svg.png)
+
+Source: 
+
+http://w3.uqo.ca/iglewski/ens/inf1583/src/dev/dev_maven.php
 # Interface commune
 
 Avant l'arrivée de Maven et des outils similaires pour la gestion de build, chaque projet avait sa propre façon de bâtir un projet. Une personne dans chaque projet devait passer un certain temps à assembler les sources et les dépendances selon leur besoin.
@@ -82,6 +93,38 @@ Dans le répertoire .m2 de votre répertoire utilisateur. Vous devriez avoir un 
 ![image](img/maven-repositories.png)
 
 Source: https://maven.apache.org/repositories/index.html
+
+# Plugins
+
+## Plugin compilation
+
+Le compilateur est configuré dans le pom.xml avec le plugin *maven-compiler-plugin*. Vous pouvez spécifier la version visée de votre Java dans les propriétés/configurations.
+
+Source:
+
+https://maven.apache.org/plugins/maven-compiler-plugin/examples/set-compiler-source-and-target.html
+
+## Plugin couverture de tests unitaires
+
+Pour effectuer une analyse automatique de la couverture de test unitaire, il est préférable d'utiliser un plugin maven. Si vous converture minimale dans un projet est de 80%. Vous pourrez protéger les livraison en y ajoutant une limite à atteindre pour avoir la permission de merger les branches visées (production, release, etc.).
+
+Pour se faire, je vous suggère d'utiliser le plugin *maven-surefire-plugin*. 
+
+Pour avoir le résultat des tests, vous aurez à les créer en utilisant le répertoire src/tests et d'y ajouter les annotations @Test dans vos classes de tests.
+
+Commande maven pour exécuter les tests unitaires:
+
+    mvn test
+
+Source: 
+
+https://www.codementor.io/@noelkamphoa/how-to-generate-code-coverage-report-using-jacoco-in-a-java-application-2a3at1ts4l
+
+## Visuel sur les cycles et les plugins de base
+
+![image](img/cycle-vie.png)
+
+
 
 # Comparatif
 
