@@ -101,11 +101,17 @@ Dans le prochain formulaire, entrez des valeurs dans les champs suivants:
 
     minikube kubectl -- create namespace demomaintenance
 
-# Ajout des credentials
+# Ajout des credentials pour Nexus (dépôt docker)
 
     minikube kubectl -- create secret docker-registry regcred --docker-server=172.16.189.130:8082 --docker-username=deploy-user --docker-password=Pass123! --docker-email=de@deploy.com --namespace=demomaintenance
 
+# Ajout des variables d'environnements
 
+Ajouter l'adresse ip et le port de Nexus dans la variable NEXUS_1 : 10.10.0.28:8082
+
+Ajouter le mot de passe du serveur Nexus pour le dépot Docker: 
+NEXUS_DOCKER_PASSWORD: Pass
+NEXUS_DOCKER_USERNAME: user1
 
 
 
