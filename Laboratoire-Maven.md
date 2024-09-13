@@ -33,3 +33,7 @@ Un ancien projet doit être migré sur un nouveau serveur. Étant donné l'âge 
 
 - Participez, partagez-vous bien les tâches. 
 - Créez les branches selon le principe gitflow.
+
+# Date limite pour la remise du laboratoire Maven (2)
+
+18 septembre jusqu'à 21h heure de l'est

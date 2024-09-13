@@ -1,0 +1,111 @@
+# Tests unitaires
+
+Il existe plusieurs logiciels de tests unitaires automatisés pour faciliter la réalisation de ces tests. Nous vous proposons quelques exemples ci-dessous : 
+
+Junit : Junit est un outil de test gratuit utilisé pour le langage de programmation Java. Cet outil teste d’abord les données et les insère ensuite dans le morceau de code.
+
+
+UnitTest : UnitTest est un framework de style xUnites pour Python. Il s’agit d’un logiciel standard qui est fourni avec Python pour la réalisation de test unitaire.  
+
+NUnit : NUnit est un framework qui prend en charge beaucoup de plateformes .NET.  Il s’agit d’un outil open source qui permet d’écrire des scripts manuellement. Il permet de tester les données et de les exécuter en même temps sans interruption. 
+
+
+EMMA :  EMMA est une boîte à outils open source pour l’analyse et le suivi du code écrit en langage Java. Emma supporte les types de couverture comme les méthodes, les lignes, les blocs de base. 
+
+PHPUnit : PHPUnit est un logiciel de test unitaire pour les programmeurs PHP. Il prend de petites portions de code, appelées unités, et teste chacune d’entre elles séparément. 
+
+Des outils d’analyse de la qualité du code comme SonarQube, permettent également de mesurer le taux de couverture du code par des tests unitaires.
+
+Ce ne sont là que quelques-uns des outils de test unitaire qui sont disponibles. La liste est bien plus longue, notamment pour les langages C et Java, mais vous êtes certain de trouver un outil de test unitaire pour vos besoins de programmation, quel que soit le langage que vous utilisez. 
+
+## Test unitaire : Avantages
+
+Pour les développeurs qui souhaitent savoir quelles sont les caractéristiques d’une unité et comment les utiliser, les tests unitaires permet d’acquérir une connaissance de base sur l’API de l’unité. 
+
+Les tests unitaires permettent au programmeur de remanier le code ultérieurement et de s’assurer que le module fonctionne toujours correctement (c’est le test de régression). 
+
+La procédure consiste à écrire des cas de test pour toutes les fonctions et méthodes, afin que chaque fois qu’un changement provoque une erreur, celle-ci puisse être rapidement identifiée et corrigée. 
+
+Du fait de la structure des tests unitaires, nous pouvons tester certaines parties du projet sans attendre que d’autres soient terminées.
+
+## Test unitaire : Inconvénients
+
+Il est impossible d’attendre de la part des tests unitaires qu’ils détectent toutes les erreurs d’un programme. En effet, il n’est pas possible d’évaluer tous les chemins possibles dans le processus de développement, même dans les programmes les plus simples. 
+
+Les tests unitaires, de par leur propre conception, se focalisent sur une seule unité de code. Ils ne peuvent donc pas détecter les erreurs liées à l’intégration ou les erreurs généralisées liées au système.
+
+Il est recommandé d’utiliser les tests unitaires en complément d’autres activités de test.
+
+## Bonnes pratiques des tests unitaires
+
+Les cas de tests unitaires doivent être totalement indépendants. En cas d’amélioration ou de modification des exigences, les cas de tests unitaires ne doivent pas être affectés. 
+
+Suivez des règles de nommage précises et cohérentes pour vos tests unitaires. 
+
+En cas de changement de code dans un module, assurez-vous qu’il existe un scénario de test unitaire correspondant au module, et que celui-ci a passé les tests avant de modifier sa structure. 
+
+Les bogues identifiés pendant les tests unitaires doivent être corrigés avant de passer à la phase suivante du Cycle de Vie de Développement de Logiciel (SDLC).  
+
+Tester un seul code à la fois. 
+
+Optez pour une approche du type « testez à mesure que vous codez ».
+
+# Stratégie de tests unitaires
+
+## Mockito
+
+Mockito s’utilise conjointement à JUnit. JUnit permet de créer les tests unitaires du code applicatif. Mockito quant à lui va nous permettre de simuler les comportements des dépendances afin d’isoler nos tests.
+
+### Configuration
+
+Ajoutez la dépendance dans votre pom.xml.
+
+    <dependency>
+    <groupId>org.mockito</groupId>
+    <artifactId>mockito-core</artifactId>
+    <version>5.13.0</version>
+    <dependency>
+
+Voir dans le dépôt https://mvnrepository.com/artifact/org.mockito/mockito-core
+
+### Annotation Mock
+
+Utilisez l'annotation @Mock sur les objets de dépendance que vous voulez simuler. 
+
+    @Mock
+    private RocketRepository mockRocketRepository
+
+ou
+
+    private RocketRepository mockRocketRepository = mock(RocketRepository.class)
+
+
+### Classe de test 
+
+Au début du test unitaire, il vous faut ajouter l'annotation suivante:
+
+    @ExtendedWith(MockitoExtension.class)
+    public class myTestClass {}
+
+### Préparer les objets simulés ou mockés
+
+    when(mockRocketRepository.getAll()).thenReturn(rocketList);
+
+
+### Validation des comptes
+
+En observant cette méthode, on se rend bien compte que la tester comme les autres n’est pas possible. Pour pallier ce problème, nous utiliserons la méthode verify.
+
+    verify(mockedObject, times(x)).someMethod();
+
+## Json
+
+Ici, on utilise json pour récupérer des objets java à partir du format json. Il est préférable de sauvegarder nos tests en format json pour ensuite les utiliser au lieu de les créer à chaque fois à l'aide d'un Builder ou un constructeur.
+
+
+
+# Référence
+
+https://www.all4test.fr/blog-du-testeur/test-unitaire-guide-complet/
+
+https://blog.ippon.fr/2020/06/05/mockito-pour-les-debutants/

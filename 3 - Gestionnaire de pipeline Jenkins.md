@@ -60,3 +60,29 @@ Voici un exemple de pipeline en python:
 
 https://www.jenkins.io/doc/pipeline/tour/hello-world/
 
+# Tests d'acceptances dans les pipelines (Jenkins)
+
+Voici les étapes typiques des tests d'acceptances pour un pipeline Jenkins. 
+
+1. Le développeur pousse le changement sur GitHub.
+
+2. Jenkins détecte le changement et provoque un build and valide le code courrant.
+
+3. Jenkins provoque la phase de commit pour contruire l'image Docker.
+
+4. Jenkins pousse la nouvelle image Docker sur le dépôt docker.
+
+5. Jenkins exécute le container Docker dans un environnement de test (staging).
+
+6. Le containeur Docker récupère la nouvelle image Docker du dépôt (pull).
+
+7. Jenkins exécute les tests d'acceptance dans une application roulant dans l'environnement de test (stating).
+
+![image](img/jenkinsacctest.png)
+
+
+
+
+# Référence
+
+Rafal Leszko (2022), Continuous Delivery with Docker and Jenkins, Third Edition, Packt
