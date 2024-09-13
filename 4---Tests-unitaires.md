@@ -102,7 +102,7 @@ En observant cette méthode, on se rend bien compte que la tester comme les autr
 
 Ici, on utilise json pour récupérer des objets java à partir du format json. Il est préférable de sauvegarder nos tests en format json pour ensuite les utiliser au lieu de les créer à chaque fois à l'aide d'un Builder ou un constructeur.
 
-
+https://www.baeldung.com/jackson-object-mapper-tutorial
 
 # Référence
 
