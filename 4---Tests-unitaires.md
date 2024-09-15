@@ -2,7 +2,7 @@
 
 Il existe plusieurs logiciels de tests unitaires automatisés pour faciliter la réalisation de ces tests. Nous vous proposons quelques exemples ci-dessous : 
 
-Junit : Junit est un outil de test gratuit utilisé pour le langage de programmation Java. Cet outil teste d’abord les données et les insère ensuite dans le morceau de code.
+Junit : Junit est un outil de test gratuit utilisé pour le langage de programmation Java. Cet outil teste d’abord les données et les insère ensuite dans le morceau de code. Il est important de prendre la bonne version selon la génération du code. La nouvelle version de JUnit se nomme junit-jupiter-engine. Elle est en fait ce qu'on nomme Junit 5. Lorsqu'on migre vers la nouvelle version des tests unitaire JUnit Jupiter, il faut changer nos classes de tests pour importer les nouveaux outils de tests unitaires. Alors garde aux migrations! On doit aussi migrer les tests unitaires lorsqu'on migre une application!
 
 
 UnitTest : UnitTest est un framework de style xUnites pour Python. Il s’agit d’un logiciel standard qui est fourni avec Python pour la réalisation de test unitaire.  
