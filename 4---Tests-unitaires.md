@@ -2,23 +2,27 @@
 
 Il existe plusieurs logiciels de tests unitaires automatisés pour faciliter la réalisation de ces tests. Nous vous proposons quelques exemples ci-dessous : 
 
-Junit : Junit est un outil de test gratuit utilisé pour le langage de programmation Java. Cet outil teste d’abord les données et les insère ensuite dans le morceau de code. Il est important de prendre la bonne version selon la génération du code. La nouvelle version de JUnit se nomme junit-jupiter-engine. Elle est en fait ce qu'on nomme Junit 5. Lorsqu'on migre vers la nouvelle version des tests unitaire JUnit Jupiter, il faut changer nos classes de tests pour importer les nouveaux outils de tests unitaires. Alors garde aux migrations! On doit aussi migrer les tests unitaires lorsqu'on migre une application!
+## Junit
+Junit est un outil de test gratuit utilisé pour le langage de programmation Java. Cet outil teste d’abord les données et les insère ensuite dans le morceau de code. Il est important de prendre la bonne version selon la génération du code. La nouvelle version de JUnit se nomme junit-jupiter-engine. Elle est en fait ce qu'on nomme Junit 5. Lorsqu'on migre vers la nouvelle version des tests unitaire JUnit Jupiter, il faut changer nos classes de tests pour importer les nouveaux outils de tests unitaires. Alors garde aux migrations! On doit aussi migrer les tests unitaires lorsqu'on migre une application!
 
 
-UnitTest : UnitTest est un framework de style xUnites pour Python. Il s’agit d’un logiciel standard qui est fourni avec Python pour la réalisation de test unitaire.  
+## UnitTest
+UnitTest est un framework de style xUnites pour Python. Il s’agit d’un logiciel standard qui est fourni avec Python pour la réalisation de test unitaire.  
 
-NUnit : NUnit est un framework qui prend en charge beaucoup de plateformes .NET.  Il s’agit d’un outil open source qui permet d’écrire des scripts manuellement. Il permet de tester les données et de les exécuter en même temps sans interruption. 
+## NUtit
+NUnit est un framework qui prend en charge beaucoup de plateformes .NET.  Il s’agit d’un outil open source qui permet d’écrire des scripts manuellement. Il permet de tester les données et de les exécuter en même temps sans interruption. 
 
+## EMMA
+EMMA est une boîte à outils open source pour l’analyse et le suivi du code écrit en langage Java. Emma supporte les types de couverture comme les méthodes, les lignes, les blocs de base. 
 
-EMMA :  EMMA est une boîte à outils open source pour l’analyse et le suivi du code écrit en langage Java. Emma supporte les types de couverture comme les méthodes, les lignes, les blocs de base. 
-
-PHPUnit : PHPUnit est un logiciel de test unitaire pour les programmeurs PHP. Il prend de petites portions de code, appelées unités, et teste chacune d’entre elles séparément. 
+## PHPUnit 
+PHPUnit est un logiciel de test unitaire pour les programmeurs PHP. Il prend de petites portions de code, appelées unités, et teste chacune d’entre elles séparément. 
 
 Des outils d’analyse de la qualité du code comme SonarQube, permettent également de mesurer le taux de couverture du code par des tests unitaires.
 
 Ce ne sont là que quelques-uns des outils de test unitaire qui sont disponibles. La liste est bien plus longue, notamment pour les langages C et Java, mais vous êtes certain de trouver un outil de test unitaire pour vos besoins de programmation, quel que soit le langage que vous utilisez. 
 
-## Test unitaire : Avantages
+# Test unitaire : Avantages
 
 Pour les développeurs qui souhaitent savoir quelles sont les caractéristiques d’une unité et comment les utiliser, les tests unitaires permet d’acquérir une connaissance de base sur l’API de l’unité. 
 
@@ -28,7 +32,7 @@ La procédure consiste à écrire des cas de test pour toutes les fonctions et m
 
 Du fait de la structure des tests unitaires, nous pouvons tester certaines parties du projet sans attendre que d’autres soient terminées.
 
-## Test unitaire : Inconvénients
+# Test unitaire : Inconvénients
 
 Il est impossible d’attendre de la part des tests unitaires qu’ils détectent toutes les erreurs d’un programme. En effet, il n’est pas possible d’évaluer tous les chemins possibles dans le processus de développement, même dans les programmes les plus simples. 
 
@@ -105,6 +109,12 @@ En observant cette méthode, on se rend bien compte que la tester comme les autr
 Vous pouvez valider les valeurs attendues avec les méthode AssertEquals qui se trouvent dans le package *org.junit.jupiter.api.Assertions*.
 
     assertEquals(rocketExpected.getId(), rocketToValidate.getId());
+
+
+## Alternative à Mockito - EasyMock
+
+https://easymock.org/
+
 
 # Plugin de Couverture de code
 
