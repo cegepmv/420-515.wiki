@@ -106,6 +106,15 @@ Vous pouvez valider les valeurs attendues avec les méthode AssertEquals qui se 
 
     assertEquals(rocketExpected.getId(), rocketToValidate.getId());
 
+# Plugin de Couverture de code
+
+Il est utile de générer systématiquement les pourcentage de couverture de code pour s'assurer de ne pas dégrader l'application en lui fournissant des nouvelles fonctionnalités.
+
+## Jacoco
+
+Jacoco est un plugin relativement simple à configurer pour fournir à notre pipeline un rapport détailé de couverture de test unitaire. Voici donc comment configurer celui-ci avec Java 17+, Spring Framework 6 et Junit 5.
+
+https://www.codementor.io/@noelkamphoa/how-to-generate-code-coverage-report-using-jacoco-in-a-java-application-2a3at1ts4l
 
 ## Json
 
