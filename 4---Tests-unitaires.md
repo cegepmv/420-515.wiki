@@ -52,9 +52,11 @@ Optez pour une approche du type « testez à mesure que vous codez ».
 
 # Stratégie de tests unitaires
 
+La meilleure stratégie pour couvrir le maximum de tests est de bien séparer les composantes et de les rendre le plus légère possible. Ça semble plus simple à dire qu'à faire. Alors, voici certains outils pour nous aider à bien découper nos tests.
+
 ## Mockito
 
-Mockito s’utilise conjointement à JUnit. JUnit permet de créer les tests unitaires du code applicatif. Mockito quant à lui va nous permettre de simuler les comportements des dépendances afin d’isoler nos tests.
+Mockito s’utilise conjointement à JUnit. JUnit permet de créer les tests unitaires du code applicatif. Mockito quant à lui va nous permettre de simuler les comportements des dépendances afin d’isoler nos tests. Si on est capable d'isoler notre test, c'est qu'il ne contient pas trop de paramètres et de dépendances. Le rôle de la composante testée est limitée et peut être simulée.
 
 ### Configuration
 
@@ -97,6 +99,13 @@ Au début du test unitaire, il vous faut ajouter l'annotation suivante:
 En observant cette méthode, on se rend bien compte que la tester comme les autres n’est pas possible. Pour pallier ce problème, nous utiliserons la méthode verify.
 
     verify(mockedObject, times(x)).someMethod();
+
+### AssertEquals
+ 
+Vous pouvez valider les valeurs attendues avec les méthode AssertEquals qui se trouvent dans le package *org.junit.jupiter.api.Assertions*.
+
+    assertEquals(rocketExpected.getId(), rocketToValidate.getId());
+
 
 ## Json
 
