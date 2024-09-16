@@ -74,7 +74,7 @@ Ajoutez la dépendance dans votre pom.xml.
     <groupId>org.mockito</groupId>
     <artifactId>mockito-core</artifactId>
     <version>5.13.0</version>
-    <dependency>
+    </dependency>
 
 Voir dans le dépôt https://mvnrepository.com/artifact/org.mockito/mockito-core
 
