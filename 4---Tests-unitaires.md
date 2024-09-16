@@ -56,7 +56,11 @@ Optez pour une approche du type « testez à mesure que vous codez ».
 
 # Stratégie de tests unitaires
 
+Les *tests en boîte blanche* (également appelés tests en boîte transparente ou en boîte de verre) sont un type de technique de test unitaire où le test est conçu en tenant compte de la structure interne du logiciel testé.
+
 La meilleure stratégie pour couvrir le maximum de tests est de bien séparer les composantes et de les rendre le plus légère possible. Ça semble plus simple à dire qu'à faire. Alors, voici certains outils pour nous aider à bien découper nos tests.
+
+Une autre stratégie populaire est les TDD: Test-Driven Development. Le développement TDD est une méthode de développement de logiciel qui consiste à concevoir un logiciel par des itérations successives très courtes (ou petits pas), telles que chaque itération est accomplie en formulant un sous-problème à résoudre sous forme d'un test avant d'écrire le code source correspondant, et où le code est continuellement remanié dans une volonté de simplification.
 
 ## Mockito
 
