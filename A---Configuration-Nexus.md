@@ -6,7 +6,9 @@
 2.  Rendez-vous sur *Security -> Roles*
 ![image](img/Screenshot%20from%202024-07-27%2017-38-48.png)
 3. Cliquez à droite sur *Create Role* et donnez-lui un nom tel que *deploy-role*.
-![image](img/nexus_createrole.png)
+    Role ID: deploy-role
+    Role Name: deploy-role
+
 4. Cliquez sur *modified applied privileges*
 5. Choisissez le privileges *nx-all*
 6. Cliquez sur *Confirm* dans la fenêtre modal.
