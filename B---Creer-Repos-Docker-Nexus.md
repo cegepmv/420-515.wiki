@@ -2,10 +2,8 @@
 
 1.  Dans *server administration and configuration*.
 2.  Cliquez sur *Repository - Repositories*.
-   ![image](img/nexus_repo1.png)
-
 3.  Créer un repository *dev-docker (Hosted)*.
-4.  Donnez-lui un nom. Tel que *docker*. Http port: 8433.
+4.  Donnez-lui un nom. Tel que *docker*. Http port: 8082.
 5.  Créer un repository *Docker (Group)*.  
 6.  Donnez-lui un nom. Tel que *docker-group*. Http port: 8434.
 7.  Ajouter *dev-docker* comme membre du groupe.
