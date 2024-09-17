@@ -4,11 +4,13 @@
 2.  Cliquez sur *Repository - Repositories*.
 3.  Créer un repository *dev-docker (Hosted)*.
 4.  Donnez-lui un nom. Tel que *docker*. Http port: 8082.
-5.  Créer un repository *Docker (Group)*.  
-6.  Donnez-lui un nom. Tel que *docker-group*. Http port: 8434.
-7.  Ajouter *dev-docker* comme membre du groupe.
+5.  Cliquez sur Create Repository en bas.
+6.  Créer un repository *Docker (Group)*.  
+7.  Donnez-lui un nom. Tel que *dev-docker-group*. Http port: vide.
+8   Ajouter *dev-docker* comme membre du groupe.5.  Cliquez sur Create Repository en bas.
+9.  Valider dans la liste des repositories que vous avez les 2 repo: *dev-docker* et *dev-docker-groupe*.
 
-8. Ajout du Nexus au Docker
+## EN ligne de commande directement sur le serveur
 
 Ajout fichier pour repository insécure (non-https)
 
