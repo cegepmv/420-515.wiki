@@ -96,6 +96,9 @@ Dans le prochain formulaire, entrez des valeurs dans les champs suivants:
 # Fonctionnel
  ![image](img/jenkins_agent_fonctionnel.png)
 
+# Démarrer minikube
+
+    minikube start
 
  # Création du namespace visé sur l'agent
 
