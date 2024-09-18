@@ -26,6 +26,9 @@ Repartir le service docker
     -> Valider le champ insecure-registry
     sudo docker info
 
+Le champ insecure Registries devrait contenir les 2 nouvelles adresses ip (non sécurisé).
+
+
 Référence: https://medium.com/codemonday/setup-nexus-oss-on-docker-as-docker-registry-for-learning-748c23f0b951
 
 
