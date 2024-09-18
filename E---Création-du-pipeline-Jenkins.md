@@ -116,6 +116,14 @@ Pipeline Utility Steps
 SSH Agent Plugins
 
 
+# Approbation des commandes (1ere tentative)
+
+N'oubliez pas d'approuver les commandes dans ce menu:
+
+[Tableau de bord]
+[Administrer Jenkins]
+[ScriptApproval]
+
 
 
 # Création du docker-compose Jenkins local
