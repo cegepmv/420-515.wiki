@@ -110,11 +110,17 @@ Dans le prochain formulaire, entrez des valeurs dans les champs suivants:
 
 # Ajout des variables d'environnements (dans Jenkins-Administrer-Nodes-Nom de l'agent)
 
-Ajouter l'adresse ip et le port de Nexus dans la variable NEXUS_1 : 10.10.0.30:8082
+Ajouter l'adresse ip et le port du dépot docker dans Nexus: 
+
+NEXUS_1 : 10.10.0.30:8082
 
 Ajouter le mot de passe du serveur Nexus pour le dépot Docker: 
+
 NEXUS_DOCKER_PASSWORD: Pass
+
 NEXUS_DOCKER_USERNAME: user1
 
+ENV_KUBE: vm (ou dev)
 
+ ![image](img/env_var.png)
 
