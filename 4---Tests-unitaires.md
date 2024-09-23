@@ -120,6 +120,78 @@ Vous pouvez valider les valeurs attendues avec les méthode AssertEquals qui se 
 https://easymock.org/
 
 
+# Test avec Spring Boot
+
+Le défi pour les tests avec Spring Boot est de simuler le point d'entré. Si vous contruisez un API avec un contrôleur, vous autrez 2 choix pour le point d'entré. Soit vous utilisez **webmvc** ou **webflux**. Webmvc est de moins en moins utilisé pour les applications plus complexes, car il est bloquant. Tandis que webflux est de plus en plus utilisé pour sa gestion non-bloquante des appels. Par contre, webflux est plus difficile à apprendre et à maîtriser. 
+
+## Test avec WebMvc
+
+Il est possible de simuler un appel au modèle webmvc avec la classe *MockMvc*. Voici un exemple pour un appel GET avec un url prédéfi.
+
+            private MockMvc mvc;
+
+            ...
+
+            mvc.perform(MockMvcRequestBuilders
+                .get("/rocket/1")
+                .accept(MediaType.APPLICATION_JSON))
+                .andDo(print())
+                .andExpect(status().isOk())
+                .andExpect(MockMvcResultMatchers.jsonPath("id").exists())
+                .andExpect(MockMvcResultMatchers.jsonPath("name").isNotEmpty());
+
+Dans cet exemple, on fait un test avec un GET /rocket/1 avec un type JSON. Il s'attend à recevoir HTTP OK (200). De plus, il faut qu'il contient dans sa réponse un id et un nom qui n'est pas vide.
+
+### Injecter les services requis pour le contrôleur testé
+
+Tout comme les autres tests avec mockito, il faut insérer les dépendances pour avoir un test qui a du sens. On sait que notre contrôleur va appeler le service pour obtenir notre objet après un get.
+
+Il faut alors créer la simulation avec un objet annoté @MockBean qui sera initialisé avant.
+
+    @MockBean
+    private RocketService mockRocketService;
+
+
+    when(mockRocketService.getRocket(anyInt())).thenReturn(creerRocketDTOTest());
+
+## Test avec webflux
+
+La différence avec webmvc pour les appels aux API est au niveau du WebClient qui remplace resttemplate et les servlet.
+
+### Configuration des tests
+
+Il faut tout d'abord définir les annotations pour déclarer que l'on utilise WebClient.
+
+    @SpringBootTest
+    @AutoConfigureWebTestClient
+    class MaClassWebTestClient {
+
+Le test est similaire au mock webMvc.
+
+    @Test
+	void exampleTest(@Autowired WebTestClient webClient) {
+		webClient
+			.get().uri("/")
+			.exchange()
+			.expectStatus().isOk()
+			.expectBody(String.class).isEqualTo("Hello World");
+	}
+
+
+## Test avec un serveur fonctionnel en test
+
+Il est possible aussi de configurer un test unitaire avec un port ouvert pour exécuter divers tests unitaires ou intégrés.
+
+    @SpringBootTest(webEnvironment = WebEnvironment.RANDOM_PORT)
+    class MyRandomPortWebTestClientTests {
+
+
+### Source
+https://howtodoinjava.com/spring-boot/junit-with-spring-boot/
+
+https://ashok-s-nair.medium.com/java-unit-testing-a-spring-boot-rest-controller-4914a57c344d
+
+
 # Plugin de Couverture de code
 
 Il est utile de générer systématiquement les pourcentage de couverture de code pour s'assurer de ne pas dégrader l'application en lui fournissant des nouvelles fonctionnalités.
@@ -143,3 +215,7 @@ https://www.baeldung.com/jackson-object-mapper-tutorial
 https://www.all4test.fr/blog-du-testeur/test-unitaire-guide-complet/
 
 https://blog.ippon.fr/2020/06/05/mockito-pour-les-debutants/
+
+Résolution junit-jupiter vs spring-boot-test (exclude):
+
+https://stackoverflow.com/questions/60471228/junit-java-lang-nosuchmethoderror-org-junit-jupiter-api-extension-extensioncont

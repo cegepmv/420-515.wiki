@@ -30,7 +30,7 @@ Dans notre cas, nous allons nous concentrer sur le fichier fournit à partir du 
 
 ## Étapes / Stages
 
-Dans un pipeline Jenkins, il faut séparer les étapes par stage. Chaque stage réprésente une étape. Que ce soit compiler, tester, déployer ou déposer du code sur un dépôt. C'est le développeur de l'application qui décide des stages.
+Dans un pipeline Jenkins, il faut séparer les étapes par *stage*. Chaque *stage* réprésente une étape. Que ce soit compiler, tester, déployer ou déposer du code sur un dépôt. C'est le développeur de l'application qui décide des stages.
 
 ## Plugins
 
