@@ -191,6 +191,8 @@ https://howtodoinjava.com/spring-boot/junit-with-spring-boot/
 
 https://ashok-s-nair.medium.com/java-unit-testing-a-spring-boot-rest-controller-4914a57c344d
 
+https://docs.spring.io/spring-boot/reference/testing/spring-boot-applications.html
+
 
 # Plugin de Couverture de code
 
