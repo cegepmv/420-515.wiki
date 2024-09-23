@@ -37,3 +37,4 @@ Un ancien projet doit être migré sur un nouveau serveur. Étant donné l'âge 
 # Date limite pour la remise du laboratoire Maven (2)
 
 18 septembre jusqu'à 21h heure de l'est
+*Pull Request* de *dev* (vos changements) vers *release* -> une branche crée à partir de la branche originale (production ou *main*).
