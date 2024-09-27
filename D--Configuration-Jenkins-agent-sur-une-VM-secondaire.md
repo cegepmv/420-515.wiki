@@ -26,10 +26,12 @@ https://gcore.com/learning/how-to-install-docker-engine-debian/
 
 Ajout fichier pour repository insécure (non-https). 
 
-sudo vi /etc/docker/daemon.json
+    sudo vi /etc/docker/daemon.json
+
+Contenu:
 
     {
-    "insecure-registries" : [ "172.16.189.130:8082", "172.16.189.130:8081" ]
+        "insecure-registries" : [ "10.10.0.30:8082", "10.10.0.30:8081" ]
     }
 
 Modification du fichier pour minikube config (ajout d'une adresse cidr).
