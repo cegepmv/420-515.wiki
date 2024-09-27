@@ -17,6 +17,11 @@ https://opensource.com/article/19/11/install-java-linux
 
     sudo apt install maven -y
 
+## Ajout de Docker engine
+
+https://gcore.com/learning/how-to-install-docker-engine-debian/
+
+
 # Ajout pour exception Nexus http
 
 Ajout fichier pour repository insécure (non-https). 
