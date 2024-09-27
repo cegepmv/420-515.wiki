@@ -79,7 +79,7 @@ Dans le prochain formulaire, entrez des valeurs dans les champs suivants:
             Non Verifying Verification Strategy
 
         Advanced
-            Entrez le chemin pour votre commande java. Exemple: /usr/lib/lib/default-java/bin/java
+            Entrez le chemin pour votre commande java. Exemple: /usr/bin/java
 
 
         Choisissez ces credentials une fois ajouté dans la fenêtre Modal.
