@@ -80,9 +80,3 @@ Voici les étapes typiques des tests d'acceptances pour un pipeline Jenkins.
 
 ![image](img/jenkinsacctest.png)
 
-
-
-
-# Référence
-
-Rafal Leszko (2022), Continuous Delivery with Docker and Jenkins, Third Edition, Packt
