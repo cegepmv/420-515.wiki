@@ -49,7 +49,7 @@ https://github.com/domleg45/420-515/wiki/E---Cr%C3%A9ation-du-pipeline-Jenkins
 - Participez, partagez-vous bien les tâches. 
 - Créez les branches selon le principe gitflow.
 
-# Date limite pour la remise du laboratoire Maven (2)
+# Date limite pour la remise du laboratoire
 
 9 octobre jusqu'à 21h heure de l'est
 *Pull Request* de *dev* (vos changements) vers *release* -> une branche crée à partir de la branche originale (production ou *main*).
