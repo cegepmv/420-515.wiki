@@ -1,0 +1,46 @@
+# Laboratoire Jenkins
+
+Le but de ce laboratoire est d'explorer les liens entre vos projets Maven fait dans le laboratoire précédent, le dépôt Nexus et de comprendre comment faire un projet de déploiement en continu avec Jenkins.
+
+## Pondération
+
+15%
+
+# Contexte
+
+Vous devez migrer le projet sur Jenkins et vous assurer qu'il fonctionne toujours et qu'il respecte certains critères de qualité.
+
+# Le projet
+
+Suite de votre projet (individuel cette fois-ci).
+
+# Objectifs et évaluations
+
+## Migrer vers Jenkins
+
+Créer un pipeline avec votre branche *dev*.
+
+- Spring Framework (issue du Spring Boot 3.3.3)
+- Spring Boot 3.3.3
+- Java 17 seulement
+
+## Exécution du code dans Jenkins (40%)
+
+- Exécution avec succès de mvn compile, test, package.
+- Création de l'image Docker.
+- Chargement de l'image Docker sur le dépôt Nexus.
+
+## Fix pour les tests unitaires. (30%)
+
+- Ajout de couverture de tests unitaires pour le code actuel. Plus le pourcentage sera élevé. Plus vous aurez de chance d'avoir les 20% dédié pour cette amélioration.
+- Ajoutez un mécanisme pour bloquer la création de l'image Docker à 60% de couverture des tests unitaires.
+
+## Participation individuelle et amélioration de l'application (30%)
+
+- Participez, partagez-vous bien les tâches. 
+- Créez les branches selon le principe gitflow.
+
+# Date limite pour la remise du laboratoire Maven (2)
+
+9 octobre jusqu'à 21h heure de l'est
+*Pull Request* de *dev* (vos changements) vers *release* -> une branche crée à partir de la branche originale (production ou *main*).
