@@ -24,11 +24,20 @@ Créer un pipeline avec votre branche *dev*.
 - Spring Boot 3.3.3
 - Java 17 seulement
 
+Créer un fichier *jenkinsfile* qui service pour la création de l'image Docker de votre API.
+
 ## Exécution du code dans Jenkins (40%)
 
 - Exécution avec succès de mvn compile, test, package.
 - Création de l'image Docker.
 - Chargement de l'image Docker sur le dépôt Nexus.
+
+### Tutoriel pour la création simple d'une image Docker
+https://github.com/domleg45/420-515/wiki/C--Cr%C3%A9er-Image-Docker
+
+### Tutoriel pour la création d'un pipeline Jenkins
+https://github.com/domleg45/420-515/wiki/E---Cr%C3%A9ation-du-pipeline-Jenkins
+
 
 ## Fix pour les tests unitaires. (30%)
 
