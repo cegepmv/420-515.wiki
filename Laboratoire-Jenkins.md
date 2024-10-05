@@ -57,3 +57,25 @@ https://github.com/domleg45/420-515/wiki/E---Cr%C3%A9ation-du-pipeline-Jenkins
 
 16 octobre jusqu'à 21h heure de l'est
 *Pull Request* de *dev* (vos changements) vers *release* -> une branche crée à partir de la branche originale (production ou *main*).
+
+# Accès
+
+## Agents
+Les agents Jenkins disponibles sont :
+
+JavaAgent
+
+JavaAgent2
+
+## Jenkins
+Jenkins: http://10.10.0.30:8080/
+
+## Nexus
+Nexus: http://10.10.0.30:8081/
+
+# Variables d'environnements
+NEXUS_1 (valeur du dépot, son url avec le port).
+
+NEXUS_DOCKER_PASSWORD (mot de passe Nexus)
+
+NEXUS_DOCKER_USERNAME (usager Nexus)
