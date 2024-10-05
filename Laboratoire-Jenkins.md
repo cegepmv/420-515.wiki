@@ -26,9 +26,9 @@ Créer un pipeline avec votre branche *dev*.
 
 Créer un fichier *jenkinsfile* qui service pour la création de l'image Docker de votre API.
 
-Donnez un le nom de votre pipeline avec le nom de votre *repository* dans github.
+Donnez un le nom de votre pipeline avec le nom de votre *repository* dans github. Par exemple: cls515-labmaven-eq18.
 
-Changez le nom *artifactId* en y ajouter le nom de votre équipe comme par exemple *rocketEq13*.
+Changez le nom *artifactId* en y ajouter le nom de votre équipe comme par exemple *rocketEq18*.
 
 ## Exécution du code dans Jenkins (40%)
 
