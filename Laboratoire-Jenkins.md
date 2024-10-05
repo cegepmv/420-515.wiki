@@ -26,6 +26,10 @@ Créer un pipeline avec votre branche *dev*.
 
 Créer un fichier *jenkinsfile* qui service pour la création de l'image Docker de votre API.
 
+Donnez un le nom de votre pipeline avec le nom de votre *repository* dans github.
+
+Changez le nom *artifactId* en y ajouter le nom de votre équipe comme par exemple *rocketEq13*.
+
 ## Exécution du code dans Jenkins (40%)
 
 - Exécution avec succès de mvn compile, test, package.
@@ -51,5 +55,5 @@ https://github.com/domleg45/420-515/wiki/E---Cr%C3%A9ation-du-pipeline-Jenkins
 
 # Date limite pour la remise du laboratoire
 
-9 octobre jusqu'à 21h heure de l'est
+16 octobre jusqu'à 21h heure de l'est
 *Pull Request* de *dev* (vos changements) vers *release* -> une branche crée à partir de la branche originale (production ou *main*).
