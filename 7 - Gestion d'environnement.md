@@ -25,13 +25,13 @@ Un logiciel mal configuré entraîne une panne de service, ce qui affecte les em
 Les systèmes informatiques fonctionnent avec des dizaines de valeurs de configuration qui changent au fil du temps. Vous pouvez utiliser des plateformes de gestion des configurations pour déterminer pourquoi des configurations spécifiques ont été modifiées et pour suivre leur impact sur le logiciel.
 
 
-# Logiciels Voute 
+# Logiciels Voute/Vault 
 
-Il existe plusieurs logiciels spécialisés pour sécuriser votre clés privés et vos mots de passe.
+Il existe plusieurs logiciels spécialisés pour sécuriser vos clés privés et vos mots de passe.
 
-Ansible Vault, K8s Sealed Secrets, Spring Cloud Config Ciphers, Vault. 
+Ansible Vault, K8s Sealed Secrets, Spring Cloud Config Ciphers, Vault By HashiCorp. 
 
-Ces logiciels permettent de restreindre l'accès à une ou plusieurs applications. De plus, il maintient un historique dans le temps des différentes valeurs entrées. Chaque application de voute permet d'avoir accès aux valeurs désirées avec l'aide de librairie ou de d'interface (API).
+Ces logiciels permettent de restreindre l'accès à une ou plusieurs applications en fonction des utilisateurs (et des groupes d'utilisateurs). De plus, il maintient un historique dans le temps des différentes valeurs entrées. Chaque application de voute permet d'avoir accès aux valeurs désirées avec l'aide de librairie ou de d'interface (API).
 
 ## Règles d'or avec les accès aux valeurs sécurisées
 
@@ -46,6 +46,23 @@ Les secrets doivent être changés régulièrement et automatiquement. Cela emp�
 3. Ne jamais partager les secrets
    
 Traitez tous les secrets comme des informations strictement confidentielles qui ne doivent jamais être partagées entre les composants (utilisateurs, applications, services). Cela garantit que si un secret fuit, l’impact est limité et la rotation du secret en question est facile et n’affecte pas les autres systèmes.
+
+# Configuration manuel
+
+Il n'est pas nécessaire d'avoir Spring Cloud Config ou bien Ansible pour réussir une stratégie de configuration à plusieurs environnements. On peut par exemple, utilisez dans nos scripts 
+de déploiement, une variable d'environnement. Cette variable peut être relié à un répertoire de configuration spécifique. Dans ce cas précis, la configuration utilisée pour le déploiement 
+doit être en provenance d'un sous-répertoire ayant le nom de la variable. Ceci n'est qu'un exemple.
+
+## Avantages
+
+Très facile à mettre en place.
+
+## Désavantages
+
+Aucun historique (sauf les versions dans le gestionnaire de sources)
+
+
+
 
 # Spring Boot
 
