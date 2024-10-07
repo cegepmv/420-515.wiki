@@ -6,7 +6,7 @@ Exemple de fichier *Jenkinsfile*
 
     pipeline {
         agent { 
-            label 'AgentJava'
+            label 'JavaAgent'
         }
         stages {
             stage('clean') {
@@ -36,7 +36,7 @@ Exemple de fichier *Jenkinsfile*
         }
     }
 
-La mention du label *AgentJava* est importante, car elle donnera le signal à Jenkins de trouver un agent disponible portant ce même nom. On peut créer des agents pour tous les types désirés. Cela dépend de ce qu'on veut exécuter comme projet (Java, Python, C++, PHP, etc.).
+La mention du label *JavaAgent* est importante, car elle donnera le signal à Jenkins de trouver un agent disponible portant ce même nom. On peut créer des agents pour tous les types désirés. Cela dépend de ce qu'on veut exécuter comme projet (Java, Python, C++, PHP, etc.).
 
 Après avoir configuré ce fichier avec vos *stages*, poussez ce fichier dans la branche sur *github* visée et préparez-vous à créer le pipeline dans Jenskins.
 
