@@ -71,7 +71,11 @@ https://www.axopen.com/blog/2021/03/docker-presentation-concepts-cles/#:~:text=U
 
    docker run  -i -t -e MYSQL_ROOT_PASSWORD=1234 mysql:latest
 
+## Options run
 
+-e variables d'environnements
+-i Keep STDIN open even if not attached
+-p publish a container's port(s) to the host
 
 # Référence
 
