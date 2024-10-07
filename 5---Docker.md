@@ -59,6 +59,19 @@ Voici de la documentation utile pour ce sujet:
 
 https://www.axopen.com/blog/2021/03/docker-presentation-concepts-cles/#:~:text=Un%20Dockerfile%20est%20un%20fichier,cours%20du%20processus%20de%20build.&text=On%20y%20retrouve%20cette%20id%C3%A9e,commande%20au%20lancement%20du%20conteneur.
 
+# Pull image
+
+   docker image pull mysql:latest
+
+# Lister les images
+
+   docker images
+
+# Démarrer un conteneur
+
+   docker run  -i -t -e MYSQL_ROOT_PASSWORD=1234 mysql:latest
+
+
 
 # Référence
 
