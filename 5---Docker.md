@@ -73,9 +73,11 @@ https://www.axopen.com/blog/2021/03/docker-presentation-concepts-cles/#:~:text=U
 
 ## Options run
 
--e variables d'environnements
--i Keep STDIN open even if not attached
--p publish a container's port(s) to the host
+-e variables d'environnements.
+
+-i garderSTDIN ouvert si non attaché.
+
+-p publier le port sur le container du host.
 
 # Référence
 
