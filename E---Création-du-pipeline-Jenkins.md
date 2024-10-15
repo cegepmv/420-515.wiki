@@ -115,6 +115,8 @@ Pipeline Utility Steps
 
 SSH Agent Plugins
 
+SSH Pipeline Steps
+
 
 # Approbation des commandes (1ere tentative)
 
