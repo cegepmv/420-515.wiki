@@ -72,7 +72,16 @@ Inspecter que les configurations de ConfigMap fonctionnent.
 
     minikube kubectl -- create secret docker-registry regcred --docker-server=172.16.189.130:8082 --docker-username=deploy-user --docker-password=Pass123! --docker-email=de@deploy.com --namespace=demomaintenance
 
+# Ajouter les variables d'environnements
 
+Dans le fichier .bashrc. Ajoutez la ligne suivante:
+
+    export NEXUS_1=10.10.0.30:8082
+    export ENV_KUBE=dev
+
+Remplacez au besoin cette adresse par votre adresse du votre dépôt Nexus (docker) avec le port choisi pour ce dépôt.
+
+ENV_KUBE est utilisé pour le
 
 # Préparer le déploiement sur Kubernetes
 
