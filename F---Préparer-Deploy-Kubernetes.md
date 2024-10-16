@@ -72,37 +72,6 @@ Inspecter que les configurations de ConfigMap fonctionnent.
 
     minikube kubectl -- create secret docker-registry regcred --docker-server=172.16.189.130:8082 --docker-username=deploy-user --docker-password=Pass123! --docker-email=de@deploy.com --namespace=demomaintenance
 
-Extraire le résultat dans un yaml (leak de sécurité)
-
-    minikube kubectl -- -n demomaintenance get secret regcred --output=yaml --namespace=demomaintenance
-
-
-Ligne de commande pour créer les secrets du nexus local.
-
-    minikube kubectl -- -n demomaintenance create secret docker-registry nexuslocal \
-  --docker-server=172.16.189.130:8082 \
-  --docker-username=deploy-user \
-  --docker-password=Pass123! \
-  --docker-email=de@deploy.com
-
-
-# Créer le fichier de configuration pour la connexion docker au nexus 
-
-Encodez en base64 votre username:password
-
-    echo -n 'deploy-user:Pass123!' | base64
-
-Prennez le résultat encodé et créer ce fichier
-
-    $HOME/.docker/config.json
-        {
-            "auths": {
-                "http://172.16.189.130:8082/v2/": {
-                    "auth": "YW11cmRhY2E6c3VwZXJzZWNyZXRwYXNzd29yZA==",
-                    "email": "amurdaca@redhat.com"
-                }
-            }
-        }
 
 
 # Préparer le déploiement sur Kubernetes
