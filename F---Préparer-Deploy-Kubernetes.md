@@ -111,7 +111,7 @@ https://bell-sw.com/blog/how-to-deploy-spring-boot-application-on-kubernetes/
 
 Voir tous les pods déjà sur votre default namespace.
 
-    minikube kuberctl -- get pods -A
+    minikube kubectl -- get pods -A
 
 
 Créer un clone sur la VM
