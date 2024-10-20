@@ -79,7 +79,7 @@ Ajout du yaml dans votre projet:
     apiVersion: networking.k8s.io/v1
     kind: Ingress
     metadata:
-    name: maintenance
+    name: maintenance-all
     spec:
     ingressClassName: nginx
     rules:
@@ -95,9 +95,18 @@ Ajout du yaml dans votre projet:
                     number: 8080
 
 
-Valider que le service fonctionne.
+### Valider que le service fonctionne.
 
-    minikube kubectl -- describe ing maintenance --namespace=demomaintenance
+    minikube kubectl -- describe ing maintenance-all --namespace=demomaintenance
+
+![image](img/resultat-ingix.png)
+
+### Récupérer l'adresse
+
+    minikube kubectl -- get ing maintenance-all --namespace=demomaintenance
+
+![image](img/resultat-adresse.png)
+
 
 # Ajout hosts localement
  Dans /etc/hosts ajouter la ligne suivante:
