@@ -109,7 +109,7 @@ Build image docker (si pas déjà fait)
 
     docker build -t 172.16.189.130:8082/edu.mv/maintenance:0.0.7 .
 
--> Mettre fichier nexus.txt dans votre projet avec le mot de passe du nexus à l'intérieur.
+-> Mettre fichier nexus.txt dans votre projet avec le mot de passe du nexus à l'intérieur. Sinon, dans Jenkins, utilisez un credential et assigner cette valeur à votre environnement (au début du script Jenkinsfile).
 
     cat nexus.txt | sudo docker login 172.16.189.130:8082 --username deploy-user --password-stdin
 
