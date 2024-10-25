@@ -50,7 +50,6 @@ https://github.com/domleg45/420-515/wiki/E---Cr%C3%A9ation-du-pipeline-Jenkins
 
 ## Participation individuelle et amélioration de l'application (30%)
 
-- Participez, partagez-vous bien les tâches. 
 - Créez les branches selon le principe gitflow.
 
 # Date limite pour la remise du laboratoire
