@@ -28,7 +28,7 @@ Créer un fichier *jenkinsfile* qui service pour la création de l'image Docker 
 
 Donnez un le nom de votre pipeline avec le nom de votre *repository* dans github. Par exemple: cls515-labmaven-eq18.
 
-Changez le nom *artifactId* en y ajouter le nom de votre équipe comme par exemple *rocketEq18*.
+Changez le nom *artifactId* en y ajouter le nom de votre équipe comme par exemple *cls515-labmaven-eq18*. Le nom du pipeline doit être le même que le nom de l'image docker et de la valeur de l'artifactId.
 
 ## Exécution du code dans Jenkins (40%)
 
@@ -73,6 +73,8 @@ Jenkins: http://10.10.0.30:8080/
 Nexus: http://10.10.0.30:8081/
 
 # Variables d'environnements
+Les variables ci-dessous sont disponible dans les agents qui vont exécuter vos stages. Il n'est pas nécessaire de les assigner à des valeurs.
+
 NEXUS_1 (valeur du dépot, son url avec le port).
 
 NEXUS_DOCKER_PASSWORD (mot de passe Nexus)
