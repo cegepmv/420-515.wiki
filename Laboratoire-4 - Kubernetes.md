@@ -1,0 +1,89 @@
+# Laboratoire 4 - Kubernetes
+
+Le but de ce laboratoire est de déployer vos projets Maven fait dans les laboratoires précédents. Le déploiement sera fait à partir de l'image Docker qui a été déposé dans le dépôt Nexus. 
+
+## Pondération
+
+15%
+
+# Contexte
+
+Vous devez déployer le projet dans Kubernetes (minikube) à partir de fichier descriptifs de format YAML.
+
+# Le projet
+
+Suite de votre projet du laboratoire 3. Dans la branche *dev* ou *develop*.
+
+# Objectifs et évaluations
+
+## Déployer sur Minikube
+
+Créer un pipeline avec votre branche *dev*.
+
+- Spring Framework (issue du Spring Boot 3.3.3)
+- Spring Boot 3.3.3
+- Java 17 seulement
+
+Ajouter à votre fichier *jenkinsfile* les stages pour déployer sur Kubernetes.
+
+Créer 2 jeux de configuration pour travailler sur votre VM ou dans l'environnement *dev*.
+
+## Exécution du code dans Jenkins (40%)
+
+- Chargement de votre image Docker sur minikube.
+
+### Tutoriel pour le déploiement sur Kubernetes
+https://github.com/domleg45/420-515/wiki/F---Pr%C3%A9parer-Deploy-Kubernetes
+
+## Gestion des configurations (30%)
+
+- 2 jeux de configurations YAML (VM et dev).
+
+Voir les notes de cours pour la configuration:
+https://github.com/domleg45/420-515/wiki/7---Gestion-d'environnement
+
+
+## Amélioration de l'application (30%)
+
+- Créez les branches selon le principe gitflow. 
+
+# Date limite pour la remise du laboratoire
+
+11 novembre 2024 11h heure de l'est
+*Pull Request* de *dev* (vos changements) vers *release* -> une branche crée à partir de la branche originale (production ou *main*).
+
+# Accès
+
+## Agents
+Les agents Jenkins disponibles sont :
+
+JavaAgent
+
+JavaAgent2
+
+## Jenkins
+Jenkins: http://10.10.0.30:8080/
+
+## Nexus
+Nexus: http://10.10.0.30:8081/
+
+# Variables d'environnements
+Les variables ci-dessous sont disponible dans les agents qui vont exécuter vos stages. Il n'est pas nécessaire de les assigner à des valeurs.
+
+NEXUS_1 (valeur du dépot, son url avec le port).
+
+NEXUS_DOCKER_USERNAME (usager Nexus)
+
+MINIKUBE_1 (valeur 10.10.0.41 serveur minikube 1)
+
+MINIKUBE_2 (valeur 10.10.0.42 serveur minikube 2)
+
+ENV_KUBE ( dev sur les serveurs du Cégep et vm pour les serveurs locaux)
+
+# Credentials
+
+NEXUS_PASSWORD = credentials('DEPLOY_USER_PASSWORD')   (ligne à ajouter dans environment de votre Jenkinsfile)
+
+Pour le SSH agent pour se connecter à minilube:
+credentials : ['agent-dev-2-ssh']
+

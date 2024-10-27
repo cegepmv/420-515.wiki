@@ -7,6 +7,12 @@ minikube kubectl cluster-info
 Kubernetes control plane is running at https://192.168.49.2:8443
 CoreDNS is running at https://192.168.49.2:8443/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy
 
+
+# Créer un namespace dans Kubernetes
+
+    minikube kubectl -- create namespace demomaintenance
+
+
 # Création du fichier YAML pour décrire l'application qui sera déployé.
 
     apiVersion: apps/v1
@@ -26,7 +32,7 @@ CoreDNS is running at https://192.168.49.2:8443/api/v1/namespaces/kube-system/se
         spec:
         containers:
             - name: maintenance
-            image: 172.16.189.130:8082/edu.mv/maintenance:0.0.7
+            image: $NEXUS_1/edu.mv/maintenance:$VERSION
             ports:
                 - containerPort: 8082
         imagePullSecrets:
@@ -36,9 +42,7 @@ CoreDNS is running at https://192.168.49.2:8443/api/v1/namespaces/kube-system/se
 
 
 
-# Créer un namespace dans Kubernetes
 
-    minikube kubectl -- create namespace demomaintenance
 
 # ConfigMap
 

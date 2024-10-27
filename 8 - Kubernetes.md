@@ -141,12 +141,88 @@ Exécute un Job de manière périodique. Le fonctionnement est très similaire �
 
 Ce service permet de définir comment le pod communique avec le cluster et les différentes composantes réseaux. 
 
+# La commande Kubectl 
+
+Kubectl est un outil en ligne de commande pour contrôler des clusters Kubernetes. kubectl recherche un fichier appelé config dans le répertoire $HOME/.kube.
+
+## Syntaxe
+
+    kubectl [commande] [TYPE] [NOM] [flags]
+
+commande: Indique l'opération que vous désirez exécuter sur une ou plusieurs ressources, par exemple create, get, describe, delete.
+
+TYPE: Indique le type de ressource. Les types de ressources sont insensibles à la casse et vous pouvez utiliser les formes singulier, pluriel ou abrégé. Par exemple, les commandes suivantes produisent le même résultat :
+
+```shell
+$ kubectl get pod pod1
+$ kubectl get pods pod1
+$ kubectl get po pod1
+```
+
+NOM: Indique le nom de la ressource. Les noms sont sensibles à la casse. Si le nom est omis, des détails pour toutes les ressources sont affichés, par exemple $ kubectl get pods.
+
+flags: Indique des flags optionnels. Par exemple, vous pouvez utiliser les flags -s ou --server pour indiquer l'adresse et le port de l'API server Kubernetes.
+
+## Opérations
+
+### **apply**	
+
+Applique un changement de configuration à une ressource depuis un fichier ou stdin.
+
+    kubectl apply -f FICHIER [flags]	
+    
+### cluster-info	
+
+Affiche les informations des endpoints du master et des services du cluster.
+
+    kubectl cluster-info [flags]	
+    
+
+### **config**	
+
+Modifie les fichiers kubeconfig. Voir les sous-commandes individuelles pour plus de détails.
+    
+    kubectl config SOUS-COMMANDE [flags]	
+    
+
+### **delete**
+
+Supprime des ressources soit depuis un fichier ou stdin, ou en indiquant des sélecteurs de label, des noms, des sélecteurs de ressources ou des ressources.
+
+    kubectl delete (-f FICHIER | TYPE [NOM | /NOM | -l label | --all]) [flags]	
+    
+    
+
+### **describe**	
+
+Affiche l'état détaillé d'une ou plusieurs ressources.
+    
+    kubectl describe (-f FICHIER | TYPE [PREFIXE_NOM | /NOM | -l label]) [flags]	
+
+### **expose**	
+
+Expose un replication controller, service ou pod comme un nouveau service Kubernetes.
+
+    kubectl expose (-f FICHIER | TYPE NOM | TYPE/NOM) [--port=port] [--protocol=TCP|UDP] [--target-port=nombre-ou-nom] [--name=nom] [--external-ip=ip-externe-ou-service] [--type=type] [flags]	
+
+### **logs**
+
+Affiche les logs d'un conteneur dans un pod.
+
+	kubectl logs POD [-c CONTENEUR] [--follow] [flags]	
 
 
+### **top**	
+
+Affiche l'utilisation des ressources (CPU/Mémoire/Stockage).
+
+    kubectl top [flags] [options]
 
 # Référence
 
 https://kubernetes.io/
+
+https://kubernetes.io/fr/docs/reference/kubectl/overview/
 
 Nigel Poulton (2024), The Kubernetes Book, nigelpoulton
 
