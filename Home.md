@@ -9,3 +9,4 @@ Bienvenue au cours de maintenance de logiciel 420-515-MV
 
 [Semaine 6 à 7 - Gestionnaire de pipeline Jenkins avec tests unitaires](https://github.com/domleg45/420-515/wiki/3---Gestionnaire-de-pipeline-Jenkins)
 
+[Semaine 8 à 9 - Kubernetes](https://github.com/domleg45/420-515/wiki/8---Kubernetes)
