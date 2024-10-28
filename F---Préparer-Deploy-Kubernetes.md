@@ -122,6 +122,10 @@ sudo vi ~/.minikube/machines/minikube/config.json
                     "172.16.189.130/32"  
                     ]}
 
+Une fois que vous avez changer les 2 fichiers pour y mettre l'adresse de la VM Nexus. Repartez docker:
+
+    sudo service docker restart
+
 
 ## Déploiement sur Kubernetes
 Ajouter les services et déploiments. Pour tout appliquer dans votre dossier courant (fichier yaml).
