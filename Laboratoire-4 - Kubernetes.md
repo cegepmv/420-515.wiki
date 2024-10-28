@@ -10,6 +10,11 @@ Le but de ce laboratoire est de déployer vos projets Maven fait dans les labora
 
 Vous devez déployer le projet dans Kubernetes (minikube) à partir de fichier descriptifs de format YAML.
 
+# Schéma
+
+
+![image](img/serveurEtapes.png)
+
 # Le projet
 
 Suite de votre projet du laboratoire 3. Dans la branche *dev* ou *develop*.
