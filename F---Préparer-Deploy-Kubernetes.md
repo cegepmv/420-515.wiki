@@ -99,6 +99,30 @@ Vous devriez voir le message: Login Succeeded.
         Vous devriez voir le téléchargement. 
         Valider ensuite le tout dans votre Nexus.
 
+### Ajout d'exception pour Nexus non https
+
+Ajout/modification fichier pour repository insécure (non-https). 
+
+    sudo vi /etc/docker/daemon.json
+
+Contenu:
+
+    {
+        "insecure-registries" : [ "10.10.0.30:8082", "10.10.0.30:8081" ]
+    }
+
+Modification du fichier pour minikube config (ajout d'une adresse cidr de votre Nexus).
+
+sudo vi ~/.minikube/machines/minikube/config.json 
+
+      "HostOptions" 
+            "EngineOptions": {
+                "InsecureRegistry": [ 
+                    "X.X.X.X",
+                    "172.16.189.130/32"  
+                    ]}
+
+
 ## Déploiement sur Kubernetes
 Ajouter les services et déploiments. Pour tout appliquer dans votre dossier courant (fichier yaml).
 
