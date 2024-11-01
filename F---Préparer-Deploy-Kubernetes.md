@@ -70,6 +70,11 @@ https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generati
 
      ssh-keygen -f ~/.ssh/jenkins_agent_key
  
+
+## Optionel - Ajout des clés publiques autorisées
+
+Ajoutez la clef publique de l'agent Jenkins qui contact minikube dans ce fichier ~/.ssh/authorized_keys
+
 ## Build local avec maven
 
 Produisez votre jar pour faire l'image Docker.
