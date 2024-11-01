@@ -32,7 +32,9 @@ Valider la commande suivante pour trouver si la valeur EXTERNAL-IP est présente
 
 ![image](img/externalIp.png)
 
+# External IP non fonctionnel?
 
+   minikube tunnel
 
 # Commande pour voir l'adresse externe
 
