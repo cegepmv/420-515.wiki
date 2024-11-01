@@ -66,6 +66,10 @@ https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generati
 
     sudo apt install maven -y
 
+## Optionel - Créer une clef privée et publique pour une connexion ssh.
+
+     ssh-keygen -f ~/.ssh/jenkins_agent_key
+ 
 ## Build local avec maven
 
 Produisez votre jar pour faire l'image Docker.
