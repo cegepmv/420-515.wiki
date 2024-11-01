@@ -38,6 +38,10 @@ Valider la commande suivante pour trouver si la valeur EXTERNAL-IP est présente
 
     minikube kubectl -- get svc --namespace=demomaintenance
 
+ou
+
+    minikube kubectl -- get ingress --namespace=demomaintenance
+
 Testez cette adresse avec une commande curl sur le serveur
 
     curl 10.99.87.252:8080/actuator/health
