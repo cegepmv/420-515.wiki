@@ -25,32 +25,28 @@ Suite de votre projet du laboratoire 3. Dans la branche *dev* ou *develop*.
 
 Créer un pipeline avec votre branche *dev*.
 
-- Spring Framework (issue du Spring Boot 3.3.3)
-- Spring Boot 3.3.3
-- Java 17 seulement
-
 Ajouter à votre fichier *jenkinsfile* les stages pour déployer sur Kubernetes.
 
 Créer 2 jeux de configuration pour travailler sur votre VM ou dans l'environnement *dev*.
 
-## Exécution du code dans Jenkins (40%)
+## Exécution du code dans Jenkins (50%)
 
 - Chargement de votre image Docker sur minikube.
+- Ajout des étapes pour créer un NodePort ou un Load Balancer.
+- Création du namespace.
 
 ### Tutoriel pour le déploiement sur Kubernetes
 https://github.com/domleg45/420-515/wiki/F---Pr%C3%A9parer-Deploy-Kubernetes
 
-## Gestion des configurations (30%)
+## Gestion des configurations (50%)
 
 - 2 jeux de configurations YAML (VM et dev).
+- Utilisez des paramètres pour choisir un environnement plutôt qu'un autre.
+- Utilisez des conditions pour raccourcir la durée de l'exécution des commandes.
 
 Voir les notes de cours pour la configuration:
 https://github.com/domleg45/420-515/wiki/7---Gestion-d'environnement
 
-
-## Amélioration de l'application (30%)
-
-- Créez les branches selon le principe gitflow. 
 
 # Date limite pour la remise du laboratoire
 
@@ -83,12 +79,20 @@ MINIKUBE_1 (valeur 10.10.0.41 serveur minikube 1)
 
 MINIKUBE_2 (valeur 10.10.0.42 serveur minikube 2)
 
-ENV_KUBE ( dev sur les serveurs du Cégep et vm pour les serveurs locaux)
+MINIKUBE_3 (valeur 10.10.0.43 serveur minikube 3)
+
+ENV_KUBE ( **dev** sur les serveurs du Cégep et **vm** pour les serveurs locaux)
 
 # Credentials
 
 NEXUS_PASSWORD = credentials('DEPLOY_USER_PASSWORD')   (ligne à ajouter dans environment de votre Jenkinsfile)
 
-Pour le SSH agent pour se connecter à minilube:
+Pour le SSH agent pour se connecter à minikube:
+
+Minikube 2
+
 credentials : ['agent-dev-2-ssh']
 
+Minikube 3
+
+credentials : ['ssh-minikube-3']
