@@ -107,6 +107,8 @@ GitHub Branch Source
 
 Coverage Plugin
 
+Jacoco Plugin
+
 Environment Injector Plugin
 
 Pipeline
