@@ -80,3 +80,55 @@ Voici les étapes typiques des tests d'acceptances pour un pipeline Jenkins.
 
 ![image](img/jenkinsacctest.png)
 
+
+## Paramètres
+
+Il est possible de définir des paramètres de plusieurs types pour faire certains branchements dans un pipeline Jenkins. On peut y mettre des choix, un boolean, un string, etc.
+
+![image](img/jenkins_params.png)
+
+Par exemple, au début du fichier Jenkinsfile. Vous pouvez les ajouter après le *agent label*:
+
+    parameters {
+        choice(name: 'DEPLOY_SERVER', choices: ['10.10.0.43','10.10.0.42','10.10.0.41'], description: 'Serveur?')
+        string(name: 'SSH_AGENT_CRED', defaultValue: 'ssh-minikube-3', description: 'Quel ssh agent credentials?')
+        booleanParam(name: 'NEW_NAMESPACE', defaultValue: false, description: 'Nouveau namespace?')
+        booleanParam(name: 'SKIP_PUSH', defaultValue: true, description: 'Skip Nexus?')
+    }
+
+## Credentials
+
+À défaut d'avoir une voute. Vous pouvez ou vous devez utiliser les credentials dans Jenkins pour protéger vos mots de passe et vos clés privés dans le but de les réutiliser sans les révéler.
+
+![image](img/jenkins_credentials.png)
+
+Vous pouvez par la suite, les utiliser dans vos scripts de cette manière:
+
+    NEXUS_PASSWORD = credentials('DEPLOY_USER_PASSWORD')
+
+## Triggers
+
+Pour mettre à jour votre code de façon continue. Vous devez vérifier direction à la source (sur github) pour savoir si du nouveau code est disponible.
+
+    triggers {
+        pollSCM 'H/2 * * * *'
+    }
+
+Cela va provoquer une validation au 2 minutes sur github. **Attention** pour ne pas abuser sur la fréquence de polling vers github. Vous pourriez être bloqué si vous essayez trop souvent.
+
+## Conditions when
+
+Pour être en mesure de rendre votre script le plus adapté possible. Il est possible de fixer certaine condition en fonction des paramètres ou de certaines variables.
+
+Par exemple, vous pouvez passer à la prochaine étape si vous ne voulez pas exécuter un push sur Nexus.
+
+      stage('Push image to Nexus') {
+            when {
+                expression {
+                    params.SKIP_PUSH == false
+                }
+            }
+            steps {
+                echo 'Login & Push to Nexus'
+            }
+        }

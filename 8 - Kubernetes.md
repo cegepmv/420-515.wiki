@@ -111,15 +111,59 @@ DaemonSet: Assure qu'un Pod s'exécute sur chaque nœud (ou un sous-ensemble).
 
 Expose un ensemble de Pods et fournit un moyen stable pour que les clients puissent y accéder.
 
+Voici un exemple de service pour exposer votre API par exemple à un port en particulier.
+
+    apiVersion: v1
+    kind: Service
+    metadata:
+      name: maintenance
+      namespace: demomaintenance
+    spec:
+      type: NodePort
+      selector:
+        app: maintenance
+    ports:
+        - protocol: TCP
+          port: 8080
+          targetPort: 8080
+          nodePort: 30001
+
 ## Namespace
 
 Un mécanisme pour diviser un cluster en plusieurs espaces de noms virtuels.
+
+Vous pouvez créer votre namespace au préalable:
+
+    minikube kubectl -- create namespace equipe123
 
 # Les services de avancés de Kubernetes
 
 ## Ingress
 
-Un objet qui expose les services HTTP d'un cluster à l'extérieur. Il permet de gérer le trafic HTTP et HTTPS en utilisant des règles de routage. 
+Un objet qui expose les services HTTP d'un cluster à l'extérieur. Il permet de gérer le trafic HTTP et HTTPS en utilisant des règles de routage.
+
+Voici un exemple de service ingress:
+
+    apiVersion: networking.k8s.io/v1
+    kind: Ingress
+    metadata:
+      name: maintenance-all
+      namespace: demomaintenance
+      annotations:
+        nginx.ingress.kubernetes.io/rewrite-target: /
+    spec:
+      ingressClassName: nginx
+      rules:
+      - host: devminikube3.lan
+        http:
+        paths:
+            - path: /
+            pathType: Prefix
+            backend:
+                service:
+                name: maintenance
+                port:
+                    number: 8080
 
 ## Volumes
 
@@ -217,6 +261,9 @@ Affiche les logs d'un conteneur dans un pod.
 Affiche l'utilisation des ressources (CPU/Mémoire/Stockage).
 
     kubectl top [flags] [options]
+
+
+
 
 # Référence
 
