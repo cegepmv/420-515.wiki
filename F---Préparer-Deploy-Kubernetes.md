@@ -127,7 +127,6 @@ sudo vi ~/.minikube/machines/minikube/config.json
       "HostOptions" 
             "EngineOptions": {
                 "InsecureRegistry": [ 
-                    "X.X.X.X",
                     "172.16.189.130/32"  
                     ]}
 
