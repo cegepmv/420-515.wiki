@@ -116,6 +116,8 @@ Où DEPLOY_SERVER est 10.10.0.41,  10.10.0.42 ou  10.10.0.43.
 
 Où EQUIPE est le répertoire que vous allez créer pour copier vos configurations.
 
+        [ -d ~/.ssh ] || mkdir ~/.ssh && chmod 0700 ~/.ssh
+        ssh-keyscan -t rsa,dsa ${DEPLOY_SERVER} >> ~/.ssh/known_hosts
         ssh ${USER_KUBE_1}@${DEPLOY_SERVER} "rm -rf ${EQUIPE}"
         ssh ${USER_KUBE_1}@${DEPLOY_SERVER} "mkdir ${EQUIPE}"
         ssh ${USER_KUBE_1}@${DEPLOY_SERVER}
