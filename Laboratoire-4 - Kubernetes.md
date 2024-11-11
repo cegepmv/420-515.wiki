@@ -73,6 +73,8 @@ Les variables ci-dessous sont disponible dans les agents qui vont exécuter vos 
 
 NEXUS_1 (valeur du dépot, son url avec le port).
 
+USER_KUBE_1 (valeur user1 - utilisateur pour minikube)
+
 NEXUS_DOCKER_USERNAME (usager Nexus)
 
 MINIKUBE_1 (valeur 10.10.0.41 serveur minikube 1)
@@ -91,8 +93,30 @@ Pour le SSH agent pour se connecter à minikube:
 
 Minikube 2
 
-credentials : ['agent-dev-2-ssh']
+credentials : ['minikube-dev-1-ssh']
+
+Minikube 2
+
+credentials : ['minikube-dev-2-ssh']
 
 Minikube 3
 
-credentials : ['ssh-minikube-3']
+credentials : ['minikube-dev-3']
+
+# Code pour se connecter à Jenkins (autre serveur via ssh)
+
+    sshagent(credentials : ['minikube-dev-3']) {
+                  echo "connect to ${env.DEPLOY_SERVER}"
+
+## Copier les configurations dans votre répertoire de travail
+
+Où ENV_CUBE est votre répertoire de configuration pour les configurations en dev (valeur=dev).
+
+Où DEPLOY_SERVER est 10.10.0.41,  10.10.0.42 ou  10.10.0.43.
+
+Où EQUIPE est le répertoire que vous allez créer pour copier vos configurations.
+
+        ssh ${USER_KUBE_1}@${DEPLOY_SERVER} "rm -rf ${EQUIPE}"
+        ssh ${USER_KUBE_1}@${DEPLOY_SERVER} "mkdir ${EQUIPE}"
+        ssh ${USER_KUBE_1}@${DEPLOY_SERVER}
+        scp -r config/${ENV_KUBE} ${DEPLOY_SERVER}:/home/${USER_KUBE_1}/${EQUIPE}
