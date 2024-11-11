@@ -91,7 +91,7 @@ NEXUS_PASSWORD = credentials('DEPLOY_USER_PASSWORD')   (ligne à ajouter dans en
 
 Pour le SSH agent pour se connecter à minikube:
 
-Minikube 2
+Minikube 1
 
 credentials : ['minikube-dev-1-ssh']
 
