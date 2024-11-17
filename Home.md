@@ -9,4 +9,10 @@ Bienvenue au cours de maintenance de logiciel 420-515-MV
 
 [Semaine 6 à 7 - Gestionnaire de pipeline Jenkins avec tests unitaires](https://github.com/domleg45/420-515/wiki/3---Gestionnaire-de-pipeline-Jenkins)
 
-[Semaine 8 à 9 - Kubernetes](https://github.com/domleg45/420-515/wiki/8---Kubernetes)
+[Semaine 8 à 11 - Kubernetes](https://github.com/domleg45/420-515/wiki/8---Kubernetes)
+
+# Semaine 12
+
+1. Ajout de paramètre dans votre yaml et votre commande kubectl deploy.
+2. Test d'acceptation dans votre pipeline.
+3. Haute disponibilité.
