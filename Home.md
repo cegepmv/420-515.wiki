@@ -11,7 +11,10 @@ Bienvenue au cours de maintenance de logiciel 420-515-MV
 
 [Semaine 8 à 11 - Kubernetes](https://github.com/domleg45/420-515/wiki/8---Kubernetes)
 
+
+
 # Semaine 12
+https://github.com/domleg45/420-515/wiki/9---Disponibilit%C3%A9-et-fiabilit%C3%A9
 
 1. Ajout de paramètre dans votre yaml et votre commande kubectl deploy.
 2. Test d'acceptation dans votre pipeline.
