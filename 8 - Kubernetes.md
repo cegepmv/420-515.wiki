@@ -215,12 +215,7 @@ Applique un changement de configuration à une ressource depuis un fichier ou st
 
     kubectl apply -f FICHIER [flags]	
 
-Ajout de paramètres (NAMESPACE, IMAGE_REPO et IMAGE_VERSION):
-
-    kubectl apply -f FICHIER \
-    --namespace=${params.NAMESPACE} \
-    --set image.repo=${params.IMAGE_REPO} \
-    --set image.version=${params.IMAGE_VERSION}
+Ajout de paramètres possible via **envsubst <**
     
 ### cluster-info	
 
