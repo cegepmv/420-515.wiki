@@ -39,24 +39,16 @@ Voici la partie à inclure pour votre application.yaml
 
 Il faut également ajouter les points d'entrées dans la définition de votre déploiement.
 
-    spec:
-      containers:
-        - name: maintenance
-          image: ${NEXUS_1}/maintenance:${VERSION}
-          ports:
-            - containerPort: 8080
-          livenessProbe:
-            httpGet:
-              path: /actuator/health/liveness
-              port: 8080
-            initialDelaySeconds: 5
-            periodSeconds: 10
-          readinessProbe:
-            httpGet:
-              path: /actuator/health/readiness
-              port: 8080
-            initialDelaySeconds: 5
-            periodSeconds: 10
+    management:
+      endpoint:
+        health:
+          group:
+            readiness:
+              include: readinessState
+          show-components: always
+          show-details: always
+          probes:
+            enabled: true
 
 # Répartisseur de charge - Load Balancer
 
@@ -75,6 +67,18 @@ Le fait d'utiliser un orchestrateur tel que Kubernetes facilite cette gestion de
 # Tests de basculement (Failover tests)
 
 Il est important de faire des tests de bascule régulièrement pour éprouver notre stratégie et appliquer des changements AVANT les réelles pannes. Pour se faire, la maintenance doit systématiquement réviser la santé des serveurs en place avec les composantes qui en dépendent (Bases de données, système de journalisation, serveurs tierces, etc.)
+
+# Ajustement de la charge
+
+Il est possible de fixer la charge en assignant plus ou moins de ressource avec le temps. Ce qui permet d'offrir une meilleure expérience à l'usager de votre service.
+
+## HorizontalPodAutoscaler
+
+Pour automatiser la répartition de la charge avec le temps, il est possible d'utiliser un service automatisé pour cette tâche. Le HorizontalPodAutoscaler permet de fixer un minimum et un maximum de charge. 
+
+Voici un exemple de service avec Kubernetes: 
+
+https://kubernetes.io/fr/docs/tasks/run-application/horizontal-pod-autoscale-walkthrough/
 
 # Référence
 
