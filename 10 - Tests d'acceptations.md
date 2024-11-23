@@ -26,9 +26,14 @@ Voici quelques fournisseurs (top 3):
 
 Checkmarx, Spectral et Veracode.
 
+Veracode (SAST):
+https://www.veracode.com/products/binary-static-analysis-sast
+
 ### Analyse dynamique de sécurité (Dynamic Application Security Testing - DAST) 
 
 Tester l'application en cours d'exécution pour détecter les vulnérabilités exploitables. Il existe énormément d'outil pour faire des tests lors de l'exécution. L'outil choisi doit être en fonction du domaine d'activité et du type de technologie utilisée (web, mobile, base de données, interface, etc.)
+
+![image](img/dast-essentials.png)
 
 https://www.rapid7.com/fundamentals/dast/
 
