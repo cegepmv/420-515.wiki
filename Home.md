@@ -23,5 +23,5 @@ https://github.com/domleg45/420-515/wiki/9---Disponibilit%C3%A9-et-fiabilit%C3%A
 # Semaine 13
 
 1. Présentation du projet final.
-2. Quiz 5%
-3. Tests d'acceptations et sécurisation du code.
+2. Tests d'acceptations et sécurisation du code.
+3. Quiz 5%
