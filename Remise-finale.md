@@ -32,7 +32,7 @@ La gestion de la configuration doit être facilement portable. Il faut alors que
 ## Effectuez un test d'acceptance - 10%
 Pour certifier que le projet continue de répondre aux critères de créer et de récupérer un rocket, vous devez ajouter une étape supplémentaire pour tester l'application déployer en **dev**. Vous devez effectuer le test dans le pipeline une fois que le déploiement est terminé. Vous pouvez utiliser la commande **kubectl** **get** **deploy** pour vous informer de l'état du déploiement.
 
-# Évalutation - Améliorations du pipeline (au choix pour 30%)
+# Évalutation - Améliorations du pipeline (au choix pour 30%, 10% à 15% pour chaque changement )
 
 ## Ajoutez un paramètre pour ajuster la charge 
 Assurez-vous de mettre un paramètre pour ajuster la charge. Vous avez le choix de manipuler votre deployement.yaml ou d'utiliser HorizontalPodAutoscaler pour d'adapter la charge de façon dynamique. Pour un maximum de points, il est suggéré d'implémenter la solution avec HorizontalPodAutoscaler.
