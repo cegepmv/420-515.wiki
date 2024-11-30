@@ -30,4 +30,5 @@ https://github.com/domleg45/420-515/wiki/9---Disponibilit%C3%A9-et-fiabilit%C3%A
 
 1. Révision dependency check avec évolution des vulnérabilités.
 2. Exemple de validation du déploiement avec des boucles et des sleep en groovy + sh.
-3. Troubleshooting + Habilités humaines en maintenance.
+3. Révision concept Kubernetes.
+4. Troubleshooting + Habilités humaines en maintenance.
