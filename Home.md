@@ -25,3 +25,9 @@ https://github.com/domleg45/420-515/wiki/9---Disponibilit%C3%A9-et-fiabilit%C3%A
 1. Présentation du projet final.
 2. Tests d'acceptations et sécurisation du code.
 3. Quiz 5%
+   
+# Semaine 14
+
+1. Révision dependency check avec évolution des vulnérabilités.
+2. Exemple de validation du déploiement avec des boucles et des sleep en groovy + sh.
+3. Troubleshooting + Habilités humaines en maintenance.

@@ -160,14 +160,19 @@ Autrement, si vous avez une erreur dans votre image *errimagepull* ou *imagepull
 
 Voir le statut de vos pods seulement
 
-1.
+1. Valider la liste des pods de votre namespace: 
 
     minikube kubectl -- get pods -n eq18
-2.
+
+2. Valider les infos du pods.
 
     minikube kubectl -- describe pod <nom-du-pod> -n eq18
 
-3.
+3. Voir les logs à l'intérieur de votre pod (applicative).
+
+    minikube kubectl -- logs <nom-du-pod> -n eq18
+
+4. Voir le résultat du déploiement pas à pas en cas d'erreur.
 
     minikube kubectl -- get events -n eq18 --sort-by='.metadata.creationTimestamp'
 

@@ -11,8 +11,7 @@ La première étape pour faire des tests d'acceptation est de créer des scénar
 
 ### Exemple de tests d'acceptations
 
-Dans notre laboratoire, nous allons créer 2 tests étant donné qu'il y a 2 endpoints. Si on y ajoute les exceptions, il y aurait évidemment bien plus que 2 tests d'acceptations. Alors, il faut faire une analyse en profondeur de votre application pour tenir compte de tous les scénarios réels.
-
+Dans notre laboratoire, nous pourrioms créer 2 tests étant donné qu'il y a 2 endpoints. Si on y ajoute les exceptions, il y aurait évidemment bien plus que 2 tests d'acceptations. Alors, il faut faire une analyse en profondeur de votre application pour tenir compte de tous les scénarios réels.
 
 ## Sécurisation du code
 
