@@ -38,28 +38,3 @@ https://coggle.it/
 
 
 
-# L'humain en vous
-
-Voici quelques trucs pour maintenir un bon équilibre avec vos collègues. Rappelez-vous que vous faites de la maintenance et que vous avez une porte ouverte sur plusieurs équipes! Vous pourriez joindre une de ces équipes un jour!
-
-## Soyez reconnaissant
-Je sais, je sais... Vous vouliez peut-être faire autre chose que des correctifs sur des tests unitaires. Mais soyez reconnaissant et faites votre maximum pour offrir le meilleur rendement possible en attendant le prochain défi. La reconnaissance que vous aurez envers ceux qui vous ont fait confiance est importante!
-
-## Patience
-Lorsque vous n'êtes pas satisfait de vos attributions­, fixez-vous un délai avant de vous exprimez sur le sujet de vos déceptions. Vous pouvez manifestez votre désir de travailler sur un projet plutồt qu'un autre. Mais il faut être patient. Lorsqu'on assigne une personne à des tâches de maintenance, on évalue le soin et l'effort que la personne est capable d'y mettre. Si après un certain temps, vous démontrez du savoir faire et de la rigueur. Il est possible de changer d'équipe. Mais il faut faire preuve de patience et de résilience face aux défis. De plus, il est possible de trouver un certain plaisir à son travail en se fixant des objectifs plutôt que de se plaindre. Tout est une question de perspective. Un jour ou l'autre, on vous demandera de faire quelque chose qui ne sera pas selon vos préférences. Il faut montrer que vous êtes capable de contribuer, même quand la volonté n'y est pas. Alors, patience!
-
-## Soyez respectueux envers les autres
-Tout le monde a le droit à sa dignité. Ce n'est pas parce qu'un de vos collègues n'est pas aussi performant à vos yeux, que vous avez le droit de lui manquer de respect. Il y a beaucoup de gens ayant différents profils et différentes qualités. Il est possible que vous ne soyez pas en mesure de voir le rôle d'un de vos collègues selon vos jugements limités. Alors, soyez en tout temps respectueux. 
-
-## Soyez constant
-Si vous avez une certaine confiance en vos moyens. Ne tardez pas à le mettre à profit avec constance. En maintenance, on peut toujours proposer des améliorations et proposer des initiatives. On peut aussi tenter d'être compétitif avec soi-même en tentant de garder un effort constant. En ayant une attitude positive malgré les obstacles, vos supérieurs vont assurément le remarquer et vous attribuez des tâches privilégiées. Ce n'est pas une garantie, mais les efforts sont souvent récompensés. À défaut d'être constant, vous aurez de la difficulté à progresser dans n'importe quel travail. Les gens dans votre équipe vont vite le constater si vous ne fournissez pas l'effort à la hauteur de vos capacités.
-
-## Faites grandir les gens autout de vous
-Lorsque vous travaillez pour fixer une anomalie ou que vous fixiez un pipeline de production. Pensez à une façon d'améliorer votre équipe ou d'aider un ou une collègue. Vos efforts pour le bien commun vont finir par vous revenir. Il y a une différence entre une personne qui travaille pour elle-même et une personne qui travaille pour l'équipe. Les directeurs et les directrices savent voir la différence.
-
-
-**On embauche pour des compérences et on congédie pour des attitudes!!!**
-
-Article intéressante:
-https://www.jobillico.com/blog/on-embauche-pour-des-competences-et-on-congedie-pour-des-attitudes/
-
