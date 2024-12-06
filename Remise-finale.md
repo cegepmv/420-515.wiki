@@ -24,7 +24,7 @@ Il faut rendre tous les .yaml avec les paramètres en utilisant la méthode envs
 Assurez-vous que toutes étapes utilisent des paramètres et des conditions pour réduire le temps d'exécution.
 
 ## Ne plus utiliser des versions héritées du parent - 10%
-Assurez-vous de retirer toute dépendance en double du pom parent. Il faut que le pom.xml soit propre, sans référence utile.
+Assurez-vous de retirer toute les dépendances en double du pom parent. Il faut que le pom.xml soit propre, sans référence déjà déclarée dans le pom parent.
 
 ## Utilisez des paramètres - 10%
 La gestion de la configuration doit être facilement portable. Il faut alors que chaque valeur qui dépend de l'environnement soit dans un paramètre qui change en fonction de l'environnment: Local, VM, dev, release, prod.
