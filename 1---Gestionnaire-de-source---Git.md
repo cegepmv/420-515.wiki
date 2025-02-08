@@ -18,6 +18,17 @@ Lorsqu’un contributeur a réalisé une modification qui est prête à l'envoye
 
 Git est en fait un gestionnaire de version décentralisé. Il y a 2 dépôts : remote et local. De plus, il maintient une version brouillon (staged, sandbox) sur le poste local.
 
+
+# Git clone
+
+Lorsque vous devez récupérer le code de votre repository (dépôt remote):
+
+   git clone https://github.com/420-411-MV/demo-i18n.git
+
+Si vous avez configuré la clef SSH dans github par exemple:
+
+   git clone git@github.com:cegepmv/420-411.git
+
 # Git Commit
 
 Le principe de la commande commit est de déposer les modifications sur une dépôt local. Il faut également être vigilant au niveau de la branche utilisé pour le commit. De plus, il est important de mettre souvent à jour la branche avant de procéder à un commit. 
